@@ -1,0 +1,974 @@
+"month","quarter","region","product_category","customer_segment","total_discount","average_discount","ship_mode","total_orders","total_sales","total_cogs","total_profit","units_sold"
+"2025-01",Q1,East,Furniture,Consumer,0.1792,0.1792,Same Day,1,53881.81,45898.58,7983.23,6
+"2025-01",Q1,East,Furniture,Consumer,0.1899,0.1899,Second Class,1,19275.7,16637.25,2638.46,3
+"2025-01",Q1,East,Furniture,Consumer,0.6366,0.12732000000000002,Standard Class,5,70151.41,55638.29,14513.13,15
+"2025-01",Q1,East,Furniture,Corporate,0.0616,0.0616,First Class,1,28913.95,21542.7,7371.25,5
+"2025-01",Q1,East,Furniture,Corporate,0.1493,0.07465,Second Class,2,211327.55000000002,160263.16999999998,51064.37,10
+"2025-01",Q1,East,Furniture,Corporate,0.3151,0.078775,Standard Class,4,134239.91999999998,101463.6,32776.33,14
+"2025-01",Q1,East,Furniture,Home Office,0.1526,0.1526,Second Class,1,20595.01,16993.41,3601.6,2
+"2025-01",Q1,East,Furniture,Home Office,0.2922,0.1461,Standard Class,2,60408.39,48350.89,12057.5,6
+"2025-01",Q1,East,Office Supplies,Consumer,0.102,0.102,Same Day,1,11495.65,8243.83,3251.82,3
+"2025-01",Q1,East,Office Supplies,Consumer,0.2152,0.1076,Standard Class,2,26723.75,19068.01,7655.75,6
+"2025-01",Q1,East,Office Supplies,Corporate,0.1581,0.1581,First Class,1,25928.94,19834.43,6094.52,4
+"2025-01",Q1,East,Office Supplies,Corporate,0.26990000000000003,0.13495000000000001,Standard Class,2,63949.53,47441.53,16507.99,7
+"2025-01",Q1,East,Office Supplies,Home Office,0.1277,0.1277,First Class,1,20141.95,14870.75,5271.2,3
+"2025-01",Q1,East,Office Supplies,Home Office,0.72,0.18,Standard Class,4,25287.739999999998,19744.41,5543.33,9
+"2025-01",Q1,East,Technology,Consumer,0.3753,0.12510000000000002,First Class,3,47366.86,36453.619999999995,10913.24,9
+"2025-01",Q1,East,Technology,Consumer,0.26489999999999997,0.13244999999999998,Second Class,2,32390.4,24806.489999999998,7583.910000000001,4
+"2025-01",Q1,East,Technology,Consumer,0.4523,0.113075,Standard Class,4,51927.36,38828.66,13098.71,5
+"2025-01",Q1,East,Technology,Corporate,0.157,0.157,Same Day,1,39575.16,31527.49,8047.67,4
+"2025-01",Q1,East,Technology,Corporate,0.2652,0.08839999999999999,Standard Class,3,102481.0,75252.25,27228.75,12
+"2025-01",Q1,East,Technology,Home Office,0.0871,0.0871,Standard Class,1,48917.76,35989.16,12928.6,6
+"2025-01",Q1,North,Furniture,Consumer,0.147,0.147,Same Day,1,42907.39,35171.66,7735.73,6
+"2025-01",Q1,North,Furniture,Consumer,0.2494,0.1247,Second Class,2,18629.84,14924.32,3705.5200000000004,4
+"2025-01",Q1,North,Furniture,Consumer,0.1399,0.06995,Standard Class,2,32829.06,24748.2,8080.85,4
+"2025-01",Q1,North,Furniture,Corporate,0.0833,0.04165,Standard Class,2,123063.35,89165.23,33898.12,11
+"2025-01",Q1,North,Furniture,Home Office,0.0898,0.0898,First Class,1,29546.33,22696.51,6849.81,4
+"2025-01",Q1,North,Furniture,Home Office,0.7334,0.14668,Standard Class,5,121372.97,99621.0,21751.98,15
+"2025-01",Q1,North,Office Supplies,Consumer,0.0935,0.0935,Same Day,1,12706.8,9026.92,3679.88,2
+"2025-01",Q1,North,Office Supplies,Consumer,0.0178,0.0178,Second Class,1,8985.16,5891.25,3093.9,3
+"2025-01",Q1,North,Office Supplies,Corporate,0.2236,0.2236,Standard Class,1,9979.38,8277.13,1702.25,3
+"2025-01",Q1,North,Office Supplies,Home Office,0.3395,0.16975,Standard Class,2,22349.440000000002,17359.260000000002,4990.1900000000005,8
+"2025-01",Q1,North,Technology,Consumer,0.2452,0.1226,First Class,2,48284.17,37294.34,10989.83,5
+"2025-01",Q1,North,Technology,Corporate,0.1132,0.1132,Standard Class,1,34206.64,25905.05,8301.59,3
+"2025-01",Q1,South,Furniture,Consumer,0.6104,0.20346666666666668,First Class,3,29434.28,26190.94,3243.35,7
+"2025-01",Q1,South,Furniture,Consumer,0.1878,0.1878,Second Class,1,19346.26,16987.33,2358.93,3
+"2025-01",Q1,South,Furniture,Corporate,0.1965,0.1965,Same Day,1,27832.56,24704.76,3127.8,4
+"2025-01",Q1,South,Furniture,Corporate,0.2488,0.2488,Second Class,1,17388.12,16507.3,880.82,2
+"2025-01",Q1,South,Furniture,Corporate,0.6036,0.20120000000000002,Standard Class,3,211830.51,189949.58,21880.93,18
+"2025-01",Q1,South,Furniture,Home Office,0.2954,0.2954,First Class,1,36844.35,37293.8,-449.46,5
+"2025-01",Q1,South,Furniture,Home Office,0.2314,0.2314,Second Class,1,16272.25,15098.61,1173.63,3
+"2025-01",Q1,South,Office Supplies,Consumer,0.4999,0.24995,First Class,2,16852.55,14936.920000000002,1915.62,5
+"2025-01",Q1,South,Office Supplies,Consumer,0.8215,0.2738333333333333,Same Day,3,18135.0,16334.060000000001,1800.94,7
+"2025-01",Q1,South,Office Supplies,Consumer,0.5231,0.26155,Second Class,2,13449.19,11818.8,1630.39,3
+"2025-01",Q1,South,Office Supplies,Consumer,2.5371,0.23064545454545457,Standard Class,11,90011.45,76809.56999999999,13201.9,32
+"2025-01",Q1,South,Office Supplies,Corporate,0.1537,0.1537,Second Class,1,25870.68,20080.54,5790.14,6
+"2025-01",Q1,South,Office Supplies,Corporate,0.8565,0.28550000000000003,Standard Class,3,62022.47,57011.27,5011.2,18
+"2025-01",Q1,South,Office Supplies,Home Office,0.2715,0.2715,First Class,1,5511.69,4969.87,541.81,2
+"2025-01",Q1,South,Office Supplies,Home Office,0.5238,0.2619,Second Class,2,11713.49,10488.92,1224.5700000000002,6
+"2025-01",Q1,South,Technology,Consumer,0.9185,0.229625,Same Day,4,92842.39,80817.44,12024.94,12
+"2025-01",Q1,South,Technology,Consumer,0.2315,0.2315,Second Class,1,8953.16,7980.82,972.34,2
+"2025-01",Q1,South,Technology,Consumer,1.5755,0.22507142857142856,Standard Class,7,177366.17,159148.85,18217.32,23
+"2025-01",Q1,South,Technology,Corporate,0.1899,0.1899,First Class,1,61315.3,51850.41,9464.89,6
+"2025-01",Q1,South,Technology,Home Office,0.2129,0.2129,Same Day,1,51087.16,44461.33,6625.83,5
+"2025-01",Q1,South,Technology,Home Office,0.242,0.242,Second Class,1,11269.4,10184.53,1084.87,2
+"2025-01",Q1,South,Technology,Home Office,0.5146,0.2573,Standard Class,2,27132.33,24732.47,2399.86,4
+"2025-01",Q1,West,Furniture,Consumer,0.182,0.182,First Class,1,8560.53,7390.51,1170.02,2
+"2025-01",Q1,West,Furniture,Consumer,0.6631,0.13262000000000002,Standard Class,5,65257.35,55449.43,9807.9,11
+"2025-01",Q1,West,Furniture,Corporate,0.0867,0.0867,Second Class,1,41228.94,31881.18,9347.76,2
+"2025-01",Q1,West,Furniture,Corporate,0.2943,0.14715,Standard Class,2,70959.27,58697.399999999994,12261.880000000001,6
+"2025-01",Q1,West,Furniture,Home Office,0.1173,0.1173,First Class,1,19984.69,15988.69,3996.0,4
+"2025-01",Q1,West,Furniture,Home Office,0.174,0.174,Second Class,1,31702.4,27102.73,4599.66,4
+"2025-01",Q1,West,Furniture,Home Office,0.1402,0.1402,Standard Class,1,48478.99,39816.58,8662.4,4
+"2025-01",Q1,West,Office Supplies,Consumer,0.20950000000000002,0.10475000000000001,First Class,2,23518.18,17068.93,6449.25,8
+"2025-01",Q1,West,Office Supplies,Consumer,0.1929,0.1929,Same Day,1,13339.49,10750.86,2588.63,2
+"2025-01",Q1,West,Office Supplies,Consumer,0.76,0.19,Second Class,4,42915.43,35014.91,7900.52,11
+"2025-01",Q1,West,Office Supplies,Consumer,0.4712,0.15706666666666666,Standard Class,3,12499.06,9627.09,2871.95,3
+"2025-01",Q1,West,Office Supplies,Corporate,0.3714,0.1857,Second Class,2,26930.79,21337.440000000002,5593.35,10
+"2025-01",Q1,West,Office Supplies,Corporate,0.3913,0.19565,Standard Class,2,69325.63,55714.11,13611.52,10
+"2025-01",Q1,West,Office Supplies,Home Office,0.0195,0.0195,Same Day,1,8517.78,5650.31,2867.47,2
+"2025-01",Q1,West,Office Supplies,Home Office,0.1732,0.1732,Second Class,1,27496.58,21632.18,5864.4,4
+"2025-01",Q1,West,Office Supplies,Home Office,0.3294,0.1647,Standard Class,2,20803.190000000002,16082.55,4720.65,6
+"2025-01",Q1,West,Technology,Consumer,0.2072,0.2072,First Class,1,33135.58,28350.98,4784.6,3
+"2025-01",Q1,West,Technology,Consumer,0.1173,0.05865,Standard Class,2,51815.84,37400.75,14415.09,6
+"2025-01",Q1,West,Technology,Corporate,0.1374,0.1374,First Class,1,21082.15,16577.75,4504.4,3
+"2025-01",Q1,West,Technology,Corporate,0.0865,0.0865,Same Day,1,64195.23,47669.83,16525.41,6
+"2025-01",Q1,West,Technology,Corporate,0.0593,0.0593,Second Class,1,47971.16,34592.16,13379.0,5
+"2025-01",Q1,West,Technology,Corporate,0.1515,0.1515,Standard Class,1,45324.03,36232.25,9091.78,6
+"2025-01",Q1,West,Technology,Home Office,0.0717,0.0717,Standard Class,1,8159.32,5961.82,2197.5,1
+"2025-02",Q1,East,Furniture,Consumer,0.1507,0.1507,First Class,1,17595.81,14486.74,3109.07,3
+"2025-02",Q1,East,Furniture,Consumer,0.167,0.167,Same Day,1,17054.15,14314.95,2739.2,3
+"2025-02",Q1,East,Furniture,Consumer,0.1371,0.1371,Second Class,1,32468.31,26308.42,6159.89,4
+"2025-02",Q1,East,Furniture,Corporate,0.3104,0.1552,Second Class,2,70442.51,57965.159999999996,12477.349999999999,10
+"2025-02",Q1,East,Furniture,Corporate,0.3851,0.12836666666666666,Standard Class,3,108189.67,84722.72,23466.94,16
+"2025-02",Q1,East,Furniture,Home Office,0.1546,0.1546,Same Day,1,12187.18,10079.89,2107.28,3
+"2025-02",Q1,East,Office Supplies,Consumer,0.2494,0.08313333333333334,First Class,3,20873.2,14659.36,6213.85,6
+"2025-02",Q1,East,Office Supplies,Consumer,0.0577,0.0577,Second Class,1,12903.72,8818.76,4084.96,4
+"2025-02",Q1,East,Office Supplies,Consumer,0.6469,0.161725,Standard Class,4,33174.68,25437.1,7737.58,9
+"2025-02",Q1,East,Office Supplies,Corporate,0.4127,0.20635,Second Class,2,51402.7,42129.66,9273.04,13
+"2025-02",Q1,East,Office Supplies,Corporate,0.4118,0.10295,Standard Class,4,94066.14,67535.1,26531.04,15
+"2025-02",Q1,East,Technology,Consumer,0.11,0.055,Second Class,2,31039.04,22154.73,8884.3,3
+"2025-02",Q1,East,Technology,Consumer,0.4202,0.10505,Standard Class,4,230705.69,171965.44999999998,58740.21,16
+"2025-02",Q1,East,Technology,Corporate,0.1554,0.1554,Same Day,1,16733.74,13306.51,3427.23,3
+"2025-02",Q1,East,Technology,Corporate,0.3325,0.11083333333333334,Standard Class,3,210547.25,159483.59,51063.659999999996,17
+"2025-02",Q1,East,Technology,Home Office,0.24180000000000001,0.12090000000000001,First Class,2,72693.56,55400.380000000005,17293.18,10
+"2025-02",Q1,East,Technology,Home Office,0.0838,0.0838,Standard Class,1,93775.06,68742.32,25032.74,7
+"2025-02",Q1,North,Furniture,Consumer,0.1667,0.1667,First Class,1,8639.79,7249.43,1390.36,2
+"2025-02",Q1,North,Furniture,Consumer,0.187,0.187,Same Day,1,5098.68,4384.81,713.87,2
+"2025-02",Q1,North,Furniture,Consumer,0.1668,0.1668,Standard Class,1,9318.84,7820.23,1498.61,2
+"2025-02",Q1,North,Furniture,Corporate,0.1637,0.1637,First Class,1,37561.49,31404.39,6157.1,4
+"2025-02",Q1,North,Furniture,Corporate,0.0914,0.0914,Same Day,1,44765.74,34447.43,10318.3,3
+"2025-02",Q1,North,Furniture,Corporate,0.077,0.077,Second Class,1,89911.29,68112.34,21798.95,5
+"2025-02",Q1,North,Furniture,Corporate,0.2476,0.1238,Standard Class,2,77014.11,62723.8,14290.31,8
+"2025-02",Q1,North,Furniture,Home Office,0.2693,0.13465,First Class,2,49389.369999999995,40154.64,9234.73,5
+"2025-02",Q1,North,Office Supplies,Consumer,0.1512,0.1512,Same Day,1,20358.42,15445.9,4912.52,3
+"2025-02",Q1,North,Office Supplies,Consumer,0.1441,0.1441,Second Class,1,3430.05,2580.81,849.24,1
+"2025-02",Q1,North,Office Supplies,Corporate,0.10450000000000001,0.052250000000000005,First Class,2,67135.36,45713.46000000001,21421.9,8
+"2025-02",Q1,North,Office Supplies,Corporate,0.1331,0.1331,Same Day,1,16603.27,12333.51,4269.76,4
+"2025-02",Q1,North,Office Supplies,Corporate,0.1652,0.0826,Standard Class,2,32145.02,22597.989999999998,9547.029999999999,7
+"2025-02",Q1,North,Office Supplies,Home Office,0.5243,0.131075,Standard Class,4,36766.1,26791.24,9974.86,10
+"2025-02",Q1,North,Technology,Consumer,0.1812,0.0906,First Class,2,37913.520000000004,27213.579999999998,10699.95,4
+"2025-02",Q1,North,Technology,Consumer,0.1205,0.1205,Second Class,1,12591.07,9615.18,2975.89,2
+"2025-02",Q1,North,Technology,Consumer,0.1889,0.09445,Standard Class,2,67731.08,50258.45,17472.63,7
+"2025-02",Q1,North,Technology,Corporate,0.0916,0.0916,Same Day,1,24469.87,18090.21,6379.65,4
+"2025-02",Q1,North,Technology,Corporate,0.0657,0.0657,Second Class,1,34486.59,24789.46,9697.13,4
+"2025-02",Q1,North,Technology,Corporate,0.282,0.09399999999999999,Standard Class,3,189230.69,139479.91,49750.78,14
+"2025-02",Q1,South,Furniture,Consumer,0.5274,0.2637,First Class,2,44247.11,42830.4,1416.72,5
+"2025-02",Q1,South,Furniture,Consumer,0.3107,0.3107,Same Day,1,5639.48,5834.69,-195.22,2
+"2025-02",Q1,South,Furniture,Consumer,0.2851,0.2851,Second Class,1,54698.33,54564.98,133.35,4
+"2025-02",Q1,South,Furniture,Consumer,0.8875,0.221875,Standard Class,4,87480.51,80651.15,6829.35,13
+"2025-02",Q1,South,Furniture,Corporate,0.5024,0.2512,First Class,2,45074.729999999996,44239.020000000004,835.71,7
+"2025-02",Q1,South,Furniture,Corporate,0.1449,0.1449,Same Day,1,30492.67,25431.78,5060.89,7
+"2025-02",Q1,South,Furniture,Corporate,0.2188,0.2188,Standard Class,1,17327.61,15819.11,1508.5,4
+"2025-02",Q1,South,Furniture,Home Office,0.5174,0.2587,First Class,2,44482.06,43229.240000000005,1252.82,9
+"2025-02",Q1,South,Furniture,Home Office,0.2481,0.2481,Same Day,1,55214.26,52367.78,2846.48,6
+"2025-02",Q1,South,Furniture,Home Office,0.5112000000000001,0.25560000000000005,Standard Class,2,22739.460000000003,21827.33,912.1299999999999,7
+"2025-02",Q1,South,Office Supplies,Consumer,0.881,0.2936666666666667,First Class,3,25646.769999999997,24057.81,1588.9699999999998,10
+"2025-02",Q1,South,Office Supplies,Consumer,0.2959,0.2959,Second Class,1,16270.86,15178.93,1091.93,3
+"2025-02",Q1,South,Office Supplies,Consumer,1.0793,0.269825,Standard Class,4,30953.53,28298.920000000002,2654.61,13
+"2025-02",Q1,South,Office Supplies,Corporate,0.2262,0.2262,First Class,1,13010.25,11044.18,1966.06,2
+"2025-02",Q1,South,Office Supplies,Corporate,0.2964,0.2964,Second Class,1,27585.13,25755.19,1829.94,6
+"2025-02",Q1,South,Office Supplies,Corporate,0.3134,0.1567,Standard Class,2,35326.31,27427.12,7899.18,13
+"2025-02",Q1,South,Office Supplies,Home Office,0.2589,0.2589,Same Day,1,7252.09,6427.62,824.47,4
+"2025-02",Q1,South,Office Supplies,Home Office,0.3091,0.3091,Second Class,1,3588.65,3411.95,176.7,2
+"2025-02",Q1,South,Office Supplies,Home Office,1.0958,0.27395,Standard Class,4,48504.54,45002.590000000004,3501.94,16
+"2025-02",Q1,South,Technology,Consumer,0.2492,0.2492,Same Day,1,61680.47,56278.22,5402.25,5
+"2025-02",Q1,South,Technology,Consumer,0.5357,0.26785,Second Class,2,12832.869999999999,12044.669999999998,788.1999999999999,2
+"2025-02",Q1,South,Technology,Consumer,0.4291,0.21455,Standard Class,2,45399.1,40467.64,4931.46,5
+"2025-02",Q1,South,Technology,Corporate,0.2166,0.2166,Second Class,1,21477.66,18781.41,2696.25,2
+"2025-02",Q1,South,Technology,Corporate,0.9718,0.19436,Standard Class,5,228325.87,200372.31,27953.559999999998,27
+"2025-02",Q1,South,Technology,Home Office,0.2384,0.2384,Same Day,1,12297.63,11060.65,1236.99,2
+"2025-02",Q1,South,Technology,Home Office,0.2341,0.2341,Standard Class,1,14310.9,12800.37,1510.53,2
+"2025-02",Q1,West,Furniture,Consumer,0.5545,0.138625,Standard Class,4,68848.84,56126.909999999996,12721.94,8
+"2025-02",Q1,West,Furniture,Corporate,0.3429,0.17145,Standard Class,2,64142.27,54733.31,9408.960000000001,6
+"2025-02",Q1,West,Furniture,Home Office,0.2065,0.2065,Standard Class,1,31032.12,27618.86,3413.26,4
+"2025-02",Q1,West,Office Supplies,Consumer,0.1824,0.1824,Same Day,1,10302.9,8196.29,2106.6,2
+"2025-02",Q1,West,Office Supplies,Consumer,0.3404,0.1702,Second Class,2,17621.579999999998,13804.619999999999,3816.96,6
+"2025-02",Q1,West,Office Supplies,Consumer,0.3661,0.18305,Standard Class,2,17380.15,14120.03,3260.12,5
+"2025-02",Q1,West,Office Supplies,Corporate,0.116,0.116,Same Day,1,54155.73,39846.89,14308.84,7
+"2025-02",Q1,West,Office Supplies,Corporate,0.1962,0.0981,Standard Class,2,29893.699999999997,21545.58,8348.130000000001,6
+"2025-02",Q1,West,Office Supplies,Home Office,0.1522,0.1522,First Class,1,12335.99,9464.53,2871.46,4
+"2025-02",Q1,West,Office Supplies,Home Office,0.1073,0.1073,Standard Class,1,10256.34,7473.12,2783.23,2
+"2025-02",Q1,West,Technology,Consumer,0.1895,0.1895,First Class,1,30970.15,25920.12,5050.03,2
+"2025-02",Q1,West,Technology,Consumer,0.5486,0.18286666666666665,Second Class,3,98016.09,84701.20999999999,13314.869999999999,9
+"2025-02",Q1,West,Technology,Consumer,0.0903,0.0903,Standard Class,1,37949.36,28297.19,9652.17,4
+"2025-02",Q1,West,Technology,Corporate,0.0729,0.0729,First Class,1,20865.87,15266.66,5599.21,2
+"2025-02",Q1,West,Technology,Corporate,0.3369,0.16845,Standard Class,2,199419.86000000002,162147.4,37272.46,12
+"2025-02",Q1,West,Technology,Home Office,0.1549,0.1549,First Class,1,29443.53,23632.95,5810.58,3
+"2025-03",Q1,East,Furniture,Consumer,0.7334,0.14668,Standard Class,5,110904.12,90895.99,20008.14,16
+"2025-03",Q1,East,Furniture,Corporate,0.0293,0.0293,Same Day,1,27397.63,19735.23,7662.4,4
+"2025-03",Q1,East,Furniture,Home Office,0.0995,0.0995,Standard Class,1,64931.5,50416.05,14515.46,2
+"2025-03",Q1,East,Office Supplies,Consumer,0.5265,0.131625,Second Class,4,24608.1,18564.65,6043.45,7
+"2025-03",Q1,East,Office Supplies,Consumer,0.2243,0.11215,Standard Class,2,45344.119999999995,32743.47,12600.65,8
+"2025-03",Q1,East,Office Supplies,Corporate,0.1938,0.1938,Same Day,1,20071.27,16033.09,4038.18,5
+"2025-03",Q1,East,Office Supplies,Corporate,0.1816,0.1816,Second Class,1,11824.55,9304.6,2519.94,3
+"2025-03",Q1,East,Office Supplies,Corporate,0.1062,0.1062,Standard Class,1,20928.53,15078.77,5849.76,3
+"2025-03",Q1,East,Office Supplies,Home Office,0.1718,0.1718,First Class,1,11443.6,8898.26,2545.34,3
+"2025-03",Q1,East,Office Supplies,Home Office,0.2701,0.2701,Same Day,1,13283.13,11719.54,1563.59,4
+"2025-03",Q1,East,Office Supplies,Home Office,0.1988,0.1988,Second Class,1,6872.13,5523.55,1348.58,3
+"2025-03",Q1,East,Office Supplies,Home Office,0.4453,0.14843333333333333,Standard Class,3,25962.09,19550.67,6411.42,7
+"2025-03",Q1,East,Technology,Consumer,0.29810000000000003,0.14905000000000002,Same Day,2,39283.16,30815.41,8467.76,6
+"2025-03",Q1,East,Technology,Consumer,0.2834,0.1417,Second Class,2,37386.1,30400.31,6985.79,8
+"2025-03",Q1,East,Technology,Consumer,0.1543,0.1543,Standard Class,1,6394.47,5078.11,1316.36,1
+"2025-03",Q1,East,Technology,Corporate,0.2276,0.1138,First Class,2,110538.23999999999,82647.09,27891.15,10
+"2025-03",Q1,East,Technology,Corporate,0.0937,0.0937,Second Class,1,46962.23,34801.01,12161.21,4
+"2025-03",Q1,East,Technology,Corporate,0.172,0.172,Standard Class,1,76169.29,61779.53,14389.77,7
+"2025-03",Q1,North,Furniture,Consumer,0.0951,0.0951,Same Day,1,13052.3,10085.81,2966.49,2
+"2025-03",Q1,North,Furniture,Consumer,0.23879999999999998,0.11939999999999999,Second Class,2,47557.57,39392.24,8165.33,6
+"2025-03",Q1,North,Furniture,Consumer,0.5922000000000001,0.11844000000000002,Standard Class,5,83780.84,65866.07,17914.78,15
+"2025-03",Q1,North,Furniture,Corporate,0.1353,0.1353,First Class,1,41758.01,33765.33,7992.68,5
+"2025-03",Q1,North,Furniture,Corporate,0.1263,0.1263,Second Class,1,23491.3,18800.54,4690.76,2
+"2025-03",Q1,North,Furniture,Corporate,0.1111,0.1111,Standard Class,1,30506.5,23996.08,6510.41,3
+"2025-03",Q1,North,Furniture,Home Office,0.0757,0.0757,First Class,1,44760.44,33859.74,10900.69,9
+"2025-03",Q1,North,Office Supplies,Consumer,0.1808,0.1808,Second Class,1,11159.75,8773.0,2386.75,5
+"2025-03",Q1,North,Office Supplies,Consumer,0.1135,0.1135,Standard Class,1,5506.1,3999.92,1506.18,2
+"2025-03",Q1,North,Office Supplies,Corporate,0.0913,0.0913,Second Class,1,18091.53,12822.11,5269.42,4
+"2025-03",Q1,North,Office Supplies,Home Office,0.1533,0.1533,Standard Class,1,18861.68,14345.87,4515.81,4
+"2025-03",Q1,North,Technology,Consumer,0.4676,0.15586666666666668,Standard Class,3,128527.13999999998,101554.61,26972.54,14
+"2025-03",Q1,North,Technology,Corporate,0.1797,0.08985,Same Day,2,81247.02,62240.689999999995,19006.32,8
+"2025-03",Q1,North,Technology,Corporate,0.1631,0.08155,Standard Class,2,146159.62,108576.44,37583.18,13
+"2025-03",Q1,North,Technology,Home Office,0.24470000000000003,0.12235000000000001,First Class,2,73828.18,56025.810000000005,17802.370000000003,11
+"2025-03",Q1,North,Technology,Home Office,0.0317,0.0317,Standard Class,1,24441.16,16952.27,7488.89,2
+"2025-03",Q1,South,Furniture,Consumer,0.1757,0.1757,First Class,1,25393.29,21971.48,3421.81,4
+"2025-03",Q1,South,Furniture,Consumer,0.486,0.243,Second Class,2,29404.699999999997,27223.38,2181.3199999999997,6
+"2025-03",Q1,South,Furniture,Consumer,1.7817,0.2227125,Standard Class,8,174220.25,157069.28,17150.98,22
+"2025-03",Q1,South,Furniture,Corporate,0.2383,0.2383,First Class,1,47553.3,44526.34,3026.97,5
+"2025-03",Q1,South,Furniture,Corporate,0.5137,0.25685,Standard Class,2,57123.729999999996,55136.57,1987.16,8
+"2025-03",Q1,South,Furniture,Home Office,0.2159,0.2159,Standard Class,1,22198.68,20191.21,2007.48,5
+"2025-03",Q1,South,Office Supplies,Consumer,0.4783,0.23915,First Class,2,14157.6,12210.68,1946.92,5
+"2025-03",Q1,South,Office Supplies,Consumer,0.4854,0.2427,Second Class,2,19434.829999999998,16580.28,2854.55,8
+"2025-03",Q1,South,Office Supplies,Consumer,1.4571,0.29142,Standard Class,5,44968.590000000004,42481.63,2486.95,14
+"2025-03",Q1,South,Office Supplies,Corporate,0.3115,0.3115,First Class,1,43369.03,41375.64,1993.39,7
+"2025-03",Q1,South,Office Supplies,Corporate,0.2781,0.2781,Same Day,1,14842.34,13506.42,1335.92,4
+"2025-03",Q1,South,Office Supplies,Corporate,0.5523,0.27615,Standard Class,2,30136.010000000002,28020.78,2115.23,9
+"2025-03",Q1,South,Technology,Consumer,0.2111,0.2111,First Class,1,10739.81,9325.67,1414.14,1
+"2025-03",Q1,South,Technology,Consumer,0.5687,0.28435,Same Day,2,50207.880000000005,47948.33,2259.54,6
+"2025-03",Q1,South,Technology,Consumer,0.7543,0.25143333333333334,Second Class,3,62491.36,58118.47,4372.89,9
+"2025-03",Q1,South,Technology,Corporate,0.5375,0.26875,Same Day,2,86223.42,80908.20000000001,5315.22,11
+"2025-03",Q1,South,Technology,Corporate,0.2422,0.2422,Second Class,1,11918.34,10773.45,1144.88,1
+"2025-03",Q1,South,Technology,Corporate,1.2755,0.18221428571428572,Standard Class,7,306548.08999999997,259407.41,47140.65,30
+"2025-03",Q1,South,Technology,Home Office,0.5045,0.25225,First Class,2,52895.73,48460.61,4435.129999999999,7
+"2025-03",Q1,South,Technology,Home Office,0.7594,0.2531333333333333,Second Class,3,80149.68000000001,73542.27,6607.4,8
+"2025-03",Q1,South,Technology,Home Office,0.2886,0.2886,Standard Class,1,13632.11,13126.48,505.63,2
+"2025-03",Q1,West,Furniture,Consumer,0.3945,0.19725,First Class,2,12507.55,10943.2,1564.3500000000001,2
+"2025-03",Q1,West,Furniture,Consumer,0.45790000000000003,0.11447500000000001,Standard Class,4,62437.22,50716.45,11720.779999999999,9
+"2025-03",Q1,West,Furniture,Corporate,0.1857,0.1857,Same Day,1,95336.0,82678.75,12657.25,7
+"2025-03",Q1,West,Furniture,Corporate,0.104,0.104,Second Class,1,43317.18,34142.76,9174.42,5
+"2025-03",Q1,West,Furniture,Corporate,0.1137,0.1137,Standard Class,1,15816.09,12601.76,3214.33,3
+"2025-03",Q1,West,Furniture,Home Office,0.3537,0.17685,First Class,2,18079.71,15593.33,2486.37,3
+"2025-03",Q1,West,Furniture,Home Office,0.0974,0.0974,Second Class,1,34970.78,27362.34,7608.44,4
+"2025-03",Q1,West,Office Supplies,Consumer,0.1376,0.1376,First Class,1,8915.38,6724.48,2190.89,3
+"2025-03",Q1,West,Office Supplies,Consumer,0.1887,0.1887,Second Class,1,15390.84,12339.98,3050.86,4
+"2025-03",Q1,West,Office Supplies,Consumer,1.8164,0.16512727272727273,Standard Class,11,124445.45,96046.91,28398.54,32
+"2025-03",Q1,West,Office Supplies,Corporate,0.3754,0.1877,Same Day,2,30091.519999999997,23821.989999999998,6269.53,4
+"2025-03",Q1,West,Office Supplies,Corporate,0.0929,0.0929,Standard Class,1,3968.14,2845.44,1122.7,1
+"2025-03",Q1,West,Office Supplies,Home Office,0.1243,0.1243,Standard Class,1,5323.04,3953.57,1369.47,2
+"2025-03",Q1,West,Technology,Consumer,0.1191,0.1191,First Class,1,31017.21,23883.24,7133.97,3
+"2025-03",Q1,West,Technology,Consumer,0.2595,0.12975,Second Class,2,47731.74,36629.33,11102.41,4
+"2025-03",Q1,West,Technology,Consumer,0.6326,0.12652000000000002,Standard Class,5,164495.5,128213.17,36282.33,16
+"2025-03",Q1,West,Technology,Corporate,0.1148,0.1148,Same Day,1,34081.55,26116.49,7965.06,4
+"2025-03",Q1,West,Technology,Corporate,0.2551,0.12755,Second Class,2,150694.6,110865.41,39829.189999999995,8
+"2025-03",Q1,West,Technology,Corporate,0.1621,0.1621,Standard Class,1,117883.45,95435.09,22448.37,6
+"2025-03",Q1,West,Technology,Home Office,0.2142,0.2142,Standard Class,1,23623.42,20391.81,3231.61,4
+"2025-04",Q2,East,Furniture,Consumer,0.2646,0.1323,First Class,2,34697.39,28137.7,6559.68,5
+"2025-04",Q2,East,Furniture,Consumer,0.14,0.14,Same Day,1,36492.73,29669.86,6822.87,5
+"2025-04",Q2,East,Furniture,Consumer,0.047,0.047,Second Class,1,27018.8,19822.98,7195.82,3
+"2025-04",Q2,East,Furniture,Consumer,0.2777,0.09256666666666667,Standard Class,3,89030.69,67344.33,21686.38,9
+"2025-04",Q2,East,Furniture,Corporate,0.1712,0.1712,Standard Class,1,49837.37,42044.64,7792.73,5
+"2025-04",Q2,East,Furniture,Home Office,0.24169999999999997,0.12084999999999999,Same Day,2,55584.200000000004,44074.7,11509.5,5
+"2025-04",Q2,East,Furniture,Home Office,0.1802,0.1802,Second Class,1,11219.24,9569.25,1649.99,2
+"2025-04",Q2,East,Furniture,Home Office,0.1678,0.1678,Standard Class,1,18845.01,15834.08,3010.93,3
+"2025-04",Q2,East,Office Supplies,Consumer,0.0519,0.0519,Second Class,1,11107.35,7544.33,3563.02,4
+"2025-04",Q2,East,Office Supplies,Consumer,0.4343,0.14476666666666668,Standard Class,3,27179.449999999997,20445.07,6734.38,10
+"2025-04",Q2,East,Office Supplies,Corporate,0.1092,0.1092,Second Class,1,30351.1,21941.09,8410.01,3
+"2025-04",Q2,East,Office Supplies,Corporate,0.1602,0.1602,Standard Class,1,96202.37,73770.42,22431.95,9
+"2025-04",Q2,East,Office Supplies,Home Office,0.1534,0.1534,Same Day,1,10528.15,8008.69,2519.46,4
+"2025-04",Q2,East,Office Supplies,Home Office,0.0756,0.0756,Standard Class,1,18102.73,12612.12,5490.61,5
+"2025-04",Q2,East,Technology,Consumer,0.0714,0.0714,First Class,1,48654.03,35188.94,13465.08,5
+"2025-04",Q2,East,Technology,Consumer,0.1461,0.1461,Second Class,1,20981.42,16501.74,4479.68,3
+"2025-04",Q2,East,Technology,Consumer,0.45,0.15,Standard Class,3,80572.78,63871.32,16701.45,11
+"2025-04",Q2,East,Technology,Corporate,0.156,0.156,First Class,1,64727.32,51507.59,13219.73,6
+"2025-04",Q2,East,Technology,Corporate,0.0996,0.0996,Second Class,1,44098.7,32894.35,11204.36,5
+"2025-04",Q2,East,Technology,Corporate,0.24530000000000002,0.12265000000000001,Standard Class,2,111883.06,85665.37,26217.68,14
+"2025-04",Q2,East,Technology,Home Office,0.2129,0.10645,Second Class,2,34920.03,26184.629999999997,8735.400000000001,5
+"2025-04",Q2,East,Technology,Home Office,0.2098,0.1049,Standard Class,2,18144.91,13775.94,4368.97,3
+"2025-04",Q2,North,Furniture,Consumer,0.1212,0.1212,Same Day,1,17070.23,13581.91,3488.32,4
+"2025-04",Q2,North,Furniture,Consumer,0.0543,0.0543,Second Class,1,49687.22,36735.94,12951.28,7
+"2025-04",Q2,North,Furniture,Consumer,0.222,0.111,Standard Class,2,38275.16,29740.559999999998,8534.6,7
+"2025-04",Q2,North,Furniture,Corporate,0.0492,0.0492,Second Class,1,50093.58,36836.73,13256.85,5
+"2025-04",Q2,North,Furniture,Corporate,0.0913,0.0913,Standard Class,1,38880.38,29915.8,8964.58,4
+"2025-04",Q2,North,Furniture,Home Office,0.2116,0.1058,Standard Class,2,36703.53,28701.739999999998,8001.8,7
+"2025-04",Q2,North,Office Supplies,Consumer,0.40549999999999997,0.13516666666666666,First Class,3,21645.47,16718.88,4926.58,8
+"2025-04",Q2,North,Office Supplies,Consumer,0.165,0.165,Same Day,1,15072.32,11624.66,3447.67,4
+"2025-04",Q2,North,Office Supplies,Consumer,0.5085,0.10169999999999998,Second Class,5,54113.590000000004,38441.54,15672.06,13
+"2025-04",Q2,North,Office Supplies,Consumer,0.6729,0.13458,Standard Class,5,43753.149999999994,32949.53,10803.6,16
+"2025-04",Q2,North,Office Supplies,Corporate,0.305,0.1525,First Class,2,39608.05,30772.410000000003,8835.64,9
+"2025-04",Q2,North,Office Supplies,Corporate,0.32330000000000003,0.16165000000000002,Standard Class,2,30983.78,23781.68,7202.1,9
+"2025-04",Q2,North,Office Supplies,Home Office,0.19240000000000002,0.09620000000000001,Standard Class,2,30744.32,22148.73,8595.59,8
+"2025-04",Q2,North,Technology,Consumer,0.1405,0.1405,Same Day,1,23480.65,18346.54,5134.11,2
+"2025-04",Q2,North,Technology,Consumer,0.3764,0.12546666666666667,Second Class,3,75740.79,55531.85,20208.95,10
+"2025-04",Q2,North,Technology,Consumer,0.5556,0.11112,Standard Class,5,116391.61,89076.94,27314.65,18
+"2025-04",Q2,North,Technology,Corporate,0.2164,0.1082,Standard Class,2,126772.32,90734.56999999999,36037.74,13
+"2025-04",Q2,South,Furniture,Consumer,0.43879999999999997,0.21939999999999998,Same Day,2,69022.01,63238.54,5783.469999999999,10
+"2025-04",Q2,South,Furniture,Consumer,0.7958000000000001,0.2652666666666667,Standard Class,3,25803.28,24775.47,1027.81,5
+"2025-04",Q2,South,Furniture,Corporate,0.239,0.239,First Class,1,41280.78,38688.45,2592.33,4
+"2025-04",Q2,South,Furniture,Corporate,0.2636,0.2636,Second Class,1,42533.75,41194.27,1339.48,5
+"2025-04",Q2,South,Furniture,Corporate,1.2268,0.24535999999999997,Standard Class,5,156723.61,146022.56,10701.06,21
+"2025-04",Q2,South,Furniture,Home Office,0.2873,0.2873,First Class,1,13733.72,13743.99,-10.27,3
+"2025-04",Q2,South,Furniture,Home Office,0.2566,0.2566,Same Day,1,27688.8,26564.72,1124.08,3
+"2025-04",Q2,South,Furniture,Home Office,0.1711,0.1711,Second Class,1,5007.19,4308.22,698.97,1
+"2025-04",Q2,South,Furniture,Home Office,0.5259,0.26295,Standard Class,2,51217.71,48800.04,2417.68,6
+"2025-04",Q2,South,Office Supplies,Consumer,0.7135,0.23783333333333334,Same Day,3,20703.58,18980.28,1723.3,6
+"2025-04",Q2,South,Office Supplies,Consumer,2.5902,0.25902,Standard Class,10,127776.13,114539.52,13236.59,35
+"2025-04",Q2,South,Office Supplies,Corporate,1.0874000000000001,0.21748000000000003,Standard Class,5,94692.17,79878.23,14813.939999999999,27
+"2025-04",Q2,South,Office Supplies,Home Office,0.2492,0.2492,Same Day,1,9144.33,8000.5,1143.83,3
+"2025-04",Q2,South,Office Supplies,Home Office,1.6864,0.28106666666666663,Standard Class,6,33076.77,30841.1,2235.67,17
+"2025-04",Q2,South,Technology,Consumer,0.7727,0.25756666666666667,Same Day,3,66793.9,61363.21000000001,5430.7,11
+"2025-04",Q2,South,Technology,Consumer,0.2058,0.2058,Second Class,1,24634.2,21248.0,3386.2,4
+"2025-04",Q2,South,Technology,Consumer,1.3159,0.2193166666666667,Standard Class,6,109126.35,95407.71,13718.65,13
+"2025-04",Q2,South,Technology,Corporate,0.178,0.178,Second Class,1,10653.93,8878.46,1775.47,1
+"2025-04",Q2,South,Technology,Corporate,0.1804,0.1804,Standard Class,1,117301.78,98043.88,19257.9,7
+"2025-04",Q2,South,Technology,Home Office,0.111,0.111,First Class,1,27870.4,21476.25,6394.14,3
+"2025-04",Q2,South,Technology,Home Office,0.2054,0.2054,Same Day,1,12858.9,11085.48,1773.42,2
+"2025-04",Q2,South,Technology,Home Office,0.9018,0.22545,Standard Class,4,87119.43,77644.95,9474.48,11
+"2025-04",Q2,West,Furniture,Consumer,0.24209999999999998,0.12104999999999999,First Class,2,32208.239999999998,25939.4,6268.84,3
+"2025-04",Q2,West,Furniture,Consumer,0.3099,0.15495,Standard Class,2,56339.62,46661.119999999995,9678.49,6
+"2025-04",Q2,West,Furniture,Corporate,0.1013,0.1013,Standard Class,1,42214.19,33171.94,9042.25,4
+"2025-04",Q2,West,Furniture,Home Office,0.2179,0.10895,Standard Class,2,56375.950000000004,43263.15,13112.8,6
+"2025-04",Q2,West,Office Supplies,Consumer,0.0954,0.0954,First Class,1,18193.96,13082.46,5111.51,4
+"2025-04",Q2,West,Office Supplies,Consumer,0.3363,0.16815,Same Day,2,27062.5,21159.0,5903.49,9
+"2025-04",Q2,West,Office Supplies,Consumer,0.8643000000000001,0.17286,Second Class,5,56191.3,43942.86,12248.460000000001,20
+"2025-04",Q2,West,Office Supplies,Consumer,0.8462000000000001,0.12088571428571429,Standard Class,7,106433.33,79397.61,27035.72,21
+"2025-04",Q2,West,Office Supplies,Home Office,0.5051,0.16836666666666666,Standard Class,3,37931.3,29882.09,8049.2,12
+"2025-04",Q2,West,Technology,Consumer,0.2127,0.2127,First Class,1,23654.87,20379.89,3274.98,3
+"2025-04",Q2,West,Technology,Consumer,0.2809,0.09363333333333333,Standard Class,3,103571.54000000001,76193.09,27378.440000000002,10
+"2025-04",Q2,West,Technology,Corporate,0.2899,0.14495,Second Class,2,63027.08,50417.71,12609.37,5
+"2025-04",Q2,West,Technology,Corporate,0.095,0.095,Standard Class,1,26735.06,20037.75,6697.3,3
+"2025-04",Q2,West,Technology,Home Office,0.3185,0.15925,Standard Class,2,13844.59,11075.1,2769.48,4
+"2025-05",Q2,East,Furniture,Consumer,0.268,0.134,First Class,2,45414.95,36306.11,9108.84,6
+"2025-05",Q2,East,Furniture,Consumer,0.3964,0.0991,Standard Class,4,123974.23,98064.01000000001,25910.22,16
+"2025-05",Q2,East,Furniture,Corporate,0.1058,0.1058,First Class,1,44563.59,34845.25,9718.34,5
+"2025-05",Q2,East,Furniture,Corporate,0.0886,0.0886,Second Class,1,15858.62,12166.67,3691.95,2
+"2025-05",Q2,East,Furniture,Corporate,0.3325,0.16625,Standard Class,2,68494.06,57767.37,10726.7,9
+"2025-05",Q2,East,Furniture,Home Office,0.1175,0.1175,Same Day,1,9982.46,7908.71,2073.75,3
+"2025-05",Q2,East,Furniture,Home Office,0.2304,0.2304,Second Class,1,14633.73,13295.26,1338.48,2
+"2025-05",Q2,East,Furniture,Home Office,0.157,0.157,Standard Class,1,8313.48,6895.17,1418.32,1
+"2025-05",Q2,East,Office Supplies,Consumer,0.0644,0.0644,First Class,1,7959.64,5479.12,2480.52,3
+"2025-05",Q2,East,Office Supplies,Consumer,0.0888,0.0888,Second Class,1,4430.42,3131.22,1299.21,1
+"2025-05",Q2,East,Office Supplies,Consumer,1.2665,0.1583125,Standard Class,8,88361.07,67782.9,20578.18,21
+"2025-05",Q2,East,Office Supplies,Corporate,0.1366,0.1366,Second Class,1,20376.07,15197.79,5178.27,3
+"2025-05",Q2,East,Office Supplies,Corporate,0.1496,0.1496,Standard Class,1,24073.61,18231.75,5841.86,5
+"2025-05",Q2,East,Office Supplies,Home Office,0.1466,0.1466,First Class,1,11588.22,8744.84,2843.37,3
+"2025-05",Q2,East,Office Supplies,Home Office,0.1007,0.1007,Second Class,1,10193.51,7299.55,2893.96,4
+"2025-05",Q2,East,Technology,Consumer,0.2319,0.11595,First Class,2,41545.270000000004,31604.62,9940.64,5
+"2025-05",Q2,East,Technology,Consumer,0.3846,0.1923,Same Day,2,61261.649999999994,50856.07,10405.59,7
+"2025-05",Q2,East,Technology,Consumer,0.28169999999999995,0.09389999999999998,Second Class,3,69193.11,51113.41,18079.7,9
+"2025-05",Q2,East,Technology,Consumer,0.6031,0.12061999999999999,Standard Class,5,148096.23,112196.85,35899.38,17
+"2025-05",Q2,East,Technology,Corporate,0.2005,0.2005,First Class,1,44519.16,37397.98,7121.19,4
+"2025-05",Q2,East,Technology,Corporate,0.1828,0.1828,Second Class,1,45434.05,37338.18,8095.87,4
+"2025-05",Q2,East,Technology,Corporate,0.11449999999999999,0.057249999999999995,Standard Class,2,74658.11,53552.49,21105.62,6
+"2025-05",Q2,East,Technology,Home Office,0.1345,0.1345,First Class,1,6031.19,4680.03,1351.16,1
+"2025-05",Q2,East,Technology,Home Office,0.084,0.084,Standard Class,1,26995.19,19793.46,7201.74,3
+"2025-05",Q2,North,Furniture,Consumer,0.39249999999999996,0.19624999999999998,First Class,2,81984.75,72050.14,9934.61,8
+"2025-05",Q2,North,Furniture,Consumer,0.2607,0.08689999999999999,Standard Class,3,52258.47,39817.43,12441.03,7
+"2025-05",Q2,North,Furniture,Corporate,0.22649999999999998,0.11324999999999999,Second Class,2,82521.14,65285.61,17235.54,8
+"2025-05",Q2,North,Furniture,Corporate,0.23059999999999997,0.11529999999999999,Standard Class,2,100254.75,78532.78,21721.96,8
+"2025-05",Q2,North,Furniture,Home Office,0.1593,0.1593,Standard Class,1,41081.48,34167.13,6914.35,10
+"2025-05",Q2,North,Office Supplies,Consumer,0.30269999999999997,0.10089999999999999,First Class,3,32572.059999999998,23462.79,9109.28,8
+"2025-05",Q2,North,Office Supplies,Consumer,0.1474,0.1474,Same Day,1,14057.46,10617.86,3439.6,4
+"2025-05",Q2,North,Office Supplies,Consumer,0.3363,0.11209999999999999,Second Class,3,62706.15,44831.9,17874.24,13
+"2025-05",Q2,North,Office Supplies,Consumer,0.1153,0.1153,Standard Class,1,5561.33,4048.26,1513.07,1
+"2025-05",Q2,North,Office Supplies,Corporate,0.1392,0.1392,Second Class,1,31975.51,23922.6,8052.91,5
+"2025-05",Q2,North,Office Supplies,Corporate,0.0789,0.0789,Standard Class,1,36956.24,25838.23,11118.01,7
+"2025-05",Q2,North,Office Supplies,Home Office,0.1334,0.1334,Standard Class,1,19872.58,14767.41,5105.17,6
+"2025-05",Q2,North,Technology,Consumer,0.3301,0.16505,First Class,2,37537.32,30255.05,7282.27,6
+"2025-05",Q2,North,Technology,Consumer,0.1689,0.08445,Second Class,2,56623.53999999999,41622.479999999996,15001.07,7
+"2025-05",Q2,North,Technology,Consumer,0.2259,0.07529999999999999,Standard Class,3,61309.91,44188.25,17121.67,8
+"2025-05",Q2,North,Technology,Corporate,0.0812,0.0812,Second Class,1,44942.79,32851.25,12091.54,5
+"2025-05",Q2,North,Technology,Corporate,0.139,0.139,Standard Class,1,45338.07,35362.71,9975.36,5
+"2025-05",Q2,North,Technology,Home Office,0.0648,0.0648,Standard Class,1,30973.43,22242.19,8731.24,3
+"2025-05",Q2,South,Furniture,Consumer,0.6272,0.20906666666666665,First Class,3,51296.47,45633.85,5662.61,8
+"2025-05",Q2,South,Furniture,Consumer,0.9922,0.24805,Second Class,4,67500.17,63622.21,3877.95,14
+"2025-05",Q2,South,Furniture,Consumer,1.1663000000000001,0.23326000000000002,Standard Class,5,104143.69,97805.94,6337.72,19
+"2025-05",Q2,South,Furniture,Corporate,0.45089999999999997,0.22544999999999998,Standard Class,2,33819.67,31671.37,2148.3,5
+"2025-05",Q2,South,Furniture,Home Office,0.7050000000000001,0.23500000000000001,Standard Class,3,125039.38,116614.6,8424.78,11
+"2025-05",Q2,South,Office Supplies,Consumer,0.704,0.23466666666666666,First Class,3,20371.63,17500.95,2870.6800000000003,6
+"2025-05",Q2,South,Office Supplies,Consumer,1.2738,0.25476,Second Class,5,81973.4,71532.21,10441.19,18
+"2025-05",Q2,South,Office Supplies,Consumer,0.3876,0.1938,Standard Class,2,15643.19,12739.74,2903.45,8
+"2025-05",Q2,South,Office Supplies,Corporate,0.36819999999999997,0.18409999999999999,Second Class,2,21606.07,17073.41,4532.66,5
+"2025-05",Q2,South,Office Supplies,Corporate,0.7788,0.2596,Standard Class,3,60854.049999999996,54651.7,6202.36,15
+"2025-05",Q2,South,Office Supplies,Home Office,0.3895,0.19475,Standard Class,2,16835.59,13698.43,3137.17,6
+"2025-05",Q2,South,Technology,Consumer,0.2392,0.2392,First Class,1,19120.53,17216.01,1904.52,3
+"2025-05",Q2,South,Technology,Consumer,0.2631,0.2631,Same Day,1,20301.05,18871.14,1429.91,3
+"2025-05",Q2,South,Technology,Consumer,0.6937,0.23123333333333332,Second Class,3,57640.11,51017.92,6622.18,6
+"2025-05",Q2,South,Technology,Consumer,2.546,0.23145454545454544,Standard Class,11,197367.56,176915.45,20452.11,32
+"2025-05",Q2,South,Technology,Corporate,0.4258,0.2129,First Class,2,94640.88,81692.97,12947.91,10
+"2025-05",Q2,South,Technology,Corporate,0.1911,0.1911,Same Day,1,29384.44,24883.28,4501.16,3
+"2025-05",Q2,South,Technology,Corporate,0.5159,0.25795,Second Class,2,62675.11,58078.85,4596.25,8
+"2025-05",Q2,South,Technology,Corporate,0.6383,0.21276666666666666,Standard Class,3,160656.31,144837.38,15818.93,14
+"2025-05",Q2,South,Technology,Home Office,0.2357,0.2357,Same Day,1,15912.38,14261.35,1651.02,2
+"2025-05",Q2,South,Technology,Home Office,0.35860000000000003,0.17930000000000001,Standard Class,2,48445.05,40152.93,8292.119999999999,5
+"2025-05",Q2,West,Furniture,Consumer,0.0603,0.0603,Same Day,1,14998.81,11271.27,3727.54,2
+"2025-05",Q2,West,Furniture,Consumer,0.0134,0.0134,Second Class,1,9727.49,6962.69,2764.8,1
+"2025-05",Q2,West,Furniture,Consumer,0.7105,0.1421,Standard Class,5,133553.62,110423.70999999999,23129.9,15
+"2025-05",Q2,West,Furniture,Corporate,0.5247,0.17490000000000003,Standard Class,3,149554.49,130785.29,18769.21,16
+"2025-05",Q2,West,Furniture,Home Office,0.1409,0.1409,First Class,1,28387.4,23335.13,5052.27,3
+"2025-05",Q2,West,Furniture,Home Office,0.42310000000000003,0.14103333333333334,Standard Class,3,48865.91,39673.33,9192.58,7
+"2025-05",Q2,West,Office Supplies,Consumer,0.3932,0.1966,Second Class,2,17572.46,14041.900000000001,3530.56,4
+"2025-05",Q2,West,Office Supplies,Consumer,0.1084,0.1084,Standard Class,1,13928.64,10161.17,3767.47,6
+"2025-05",Q2,West,Office Supplies,Corporate,0.27049999999999996,0.13524999999999998,First Class,2,44269.47,32119.0,12150.47,10
+"2025-05",Q2,West,Office Supplies,Corporate,0.1636,0.1636,Second Class,1,40785.67,31719.3,9066.37,5
+"2025-05",Q2,West,Office Supplies,Home Office,0.1286,0.1286,First Class,1,7434.8,5549.25,1885.55,3
+"2025-05",Q2,West,Office Supplies,Home Office,0.2895,0.2895,Second Class,1,4827.04,4418.87,408.18,1
+"2025-05",Q2,West,Office Supplies,Home Office,0.1509,0.1509,Standard Class,1,11478.46,8792.86,2685.6,4
+"2025-05",Q2,West,Technology,Consumer,0.1121,0.1121,Same Day,1,18885.98,14428.03,4457.96,2
+"2025-05",Q2,West,Technology,Consumer,0.1162,0.1162,Second Class,1,6362.56,4882.99,1479.56,1
+"2025-05",Q2,West,Technology,Consumer,0.367,0.09175,Standard Class,4,120787.78,89541.85,31245.94,12
+"2025-05",Q2,West,Technology,Corporate,0.5572,0.1393,First Class,4,156779.79,123019.44,33760.340000000004,15
+"2025-05",Q2,West,Technology,Corporate,0.2434,0.1217,Standard Class,2,32884.69,25328.97,7555.72,3
+"2025-06",Q2,East,Furniture,Consumer,0.075,0.075,First Class,1,31445.73,23769.45,7676.28,2
+"2025-06",Q2,East,Furniture,Consumer,0.363,0.1815,Same Day,2,46134.32,39641.3,6493.039999999999,5
+"2025-06",Q2,East,Furniture,Consumer,0.3594,0.1198,Second Class,3,64947.469999999994,51682.86,13264.61,9
+"2025-06",Q2,East,Furniture,Consumer,0.6325000000000001,0.1265,Standard Class,5,156128.25,124573.84,31554.4,17
+"2025-06",Q2,East,Furniture,Corporate,0.2328,0.1164,First Class,2,60232.75,47670.43,12562.310000000001,9
+"2025-06",Q2,East,Furniture,Corporate,0.25129999999999997,0.12564999999999998,Standard Class,2,105348.35,84267.07999999999,21081.260000000002,8
+"2025-06",Q2,East,Furniture,Home Office,0.1971,0.1971,Same Day,1,30896.74,26906.2,3990.54,4
+"2025-06",Q2,East,Furniture,Home Office,0.4003,0.13343333333333332,Second Class,3,69496.84,56216.55,13280.289999999999,8
+"2025-06",Q2,East,Furniture,Home Office,0.3878,0.1939,Standard Class,2,46230.59,40778.08,5452.51,5
+"2025-06",Q2,East,Office Supplies,Consumer,0.14,0.07,Same Day,2,30605.77,21217.22,9388.55,8
+"2025-06",Q2,East,Office Supplies,Consumer,0.2758,0.1379,Second Class,2,26934.649999999998,19667.12,7267.53,5
+"2025-06",Q2,East,Office Supplies,Consumer,0.9863,0.16438333333333333,Standard Class,6,61876.94,46842.15,15034.78,20
+"2025-06",Q2,East,Office Supplies,Corporate,0.2287,0.11435,First Class,2,58794.4,44278.24,14516.16,8
+"2025-06",Q2,East,Office Supplies,Corporate,0.2925,0.14625,Second Class,2,39066.37,29325.449999999997,9740.93,11
+"2025-06",Q2,East,Office Supplies,Home Office,0.1471,0.1471,Second Class,1,8091.72,6109.93,1981.78,3
+"2025-06",Q2,East,Office Supplies,Home Office,0.3029,0.15145,Standard Class,2,31142.28,23605.03,7537.26,10
+"2025-06",Q2,East,Technology,Consumer,0.1668,0.0834,Standard Class,2,66137.16,48311.32,17825.83,6
+"2025-06",Q2,East,Technology,Corporate,0.0798,0.0798,Second Class,1,15061.47,10992.14,4069.33,3
+"2025-06",Q2,East,Technology,Corporate,0.0563,0.0563,Standard Class,1,62377.72,44391.44,17986.28,3
+"2025-06",Q2,East,Technology,Home Office,0.0962,0.0962,Second Class,1,42793.17,31797.74,10995.43,4
+"2025-06",Q2,East,Technology,Home Office,0.247,0.247,Standard Class,1,19920.09,17766.24,2153.85,3
+"2025-06",Q2,North,Furniture,Consumer,0.5272,0.1318,First Class,4,45107.42,36272.29,8835.12,8
+"2025-06",Q2,North,Furniture,Consumer,0.4884,0.1628,Standard Class,3,60208.93,51504.119999999995,8704.81,9
+"2025-06",Q2,North,Furniture,Corporate,0.1083,0.1083,First Class,1,79295.18,62174.63,17120.55,7
+"2025-06",Q2,North,Furniture,Corporate,0.2356,0.1178,Standard Class,2,41897.03,33757.08,8139.9400000000005,6
+"2025-06",Q2,North,Furniture,Home Office,0.0463,0.0463,Same Day,1,33977.72,24910.53,9067.18,4
+"2025-06",Q2,North,Office Supplies,Consumer,0.189,0.0945,First Class,2,19078.86,13366.400000000001,5712.46,4
+"2025-06",Q2,North,Office Supplies,Corporate,0.1371,0.1371,First Class,1,6672.93,4980.08,1692.85,2
+"2025-06",Q2,North,Office Supplies,Corporate,0.28049999999999997,0.09349999999999999,Standard Class,3,82020.86,58237.32,23783.55,18
+"2025-06",Q2,North,Office Supplies,Home Office,0.1222,0.1222,Same Day,1,13331.59,9780.77,3550.82,3
+"2025-06",Q2,North,Office Supplies,Home Office,0.147,0.147,Standard Class,1,1936.02,1461.58,474.44,1
+"2025-06",Q2,North,Technology,Consumer,0.15589999999999998,0.07794999999999999,First Class,2,40827.06,29402.149999999998,11424.92,5
+"2025-06",Q2,North,Technology,Consumer,0.0731,0.0731,Second Class,1,16186.01,11728.06,4457.94,2
+"2025-06",Q2,North,Technology,Consumer,0.2279,0.11395,Standard Class,2,45531.59,35346.04,10185.55,6
+"2025-06",Q2,North,Technology,Corporate,0.2957,0.14785,Standard Class,2,78418.20999999999,61942.520000000004,16475.69,10
+"2025-06",Q2,North,Technology,Home Office,0.1269,0.1269,Same Day,1,12622.53,9709.94,2912.59,2
+"2025-06",Q2,North,Technology,Home Office,0.0955,0.0955,Second Class,1,20466.31,15196.69,5269.62,4
+"2025-06",Q2,North,Technology,Home Office,0.0356,0.0356,Standard Class,1,16624.64,11577.44,5047.2,1
+"2025-06",Q2,South,Furniture,Consumer,0.1825,0.1825,Same Day,1,18873.6,16466.16,2407.44,3
+"2025-06",Q2,South,Furniture,Consumer,0.4444,0.2222,Second Class,2,34798.240000000005,31725.47,3072.7700000000004,7
+"2025-06",Q2,South,Furniture,Consumer,1.4102999999999999,0.23504999999999998,Standard Class,6,95936.16,88478.92,7457.24,14
+"2025-06",Q2,South,Furniture,Corporate,0.5942000000000001,0.29710000000000003,Second Class,2,72435.16,74584.06,-2148.8900000000003,14
+"2025-06",Q2,South,Furniture,Corporate,1.6606,0.27676666666666666,Standard Class,6,163495.12,161129.96,2365.17,24
+"2025-06",Q2,South,Furniture,Home Office,0.1982,0.1982,Second Class,1,28470.87,25323.66,3147.22,4
+"2025-06",Q2,South,Furniture,Home Office,0.2278,0.2278,Standard Class,1,10921.58,10087.15,834.44,3
+"2025-06",Q2,South,Office Supplies,Consumer,0.6061,0.30305,First Class,2,13855.73,13336.62,519.1099999999999,6
+"2025-06",Q2,South,Office Supplies,Consumer,0.2413,0.2413,Same Day,1,22263.69,19274.74,2988.95,3
+"2025-06",Q2,South,Office Supplies,Consumer,0.7168,0.23893333333333333,Standard Class,3,23290.94,20768.78,2522.15,6
+"2025-06",Q2,South,Office Supplies,Corporate,0.314,0.314,Same Day,1,4748.99,4547.69,201.3,2
+"2025-06",Q2,South,Office Supplies,Corporate,0.5141,0.25705,Second Class,2,57731.36,51149.49,6581.879999999999,9
+"2025-06",Q2,South,Office Supplies,Corporate,1.0036,0.2509,Standard Class,4,62019.740000000005,54393.39,7626.349999999999,16
+"2025-06",Q2,South,Office Supplies,Home Office,0.47440000000000004,0.23720000000000002,Second Class,2,12564.550000000001,10972.85,1591.7,4
+"2025-06",Q2,South,Technology,Consumer,0.7167,0.2389,Standard Class,3,56662.33,50315.5,6346.82,8
+"2025-06",Q2,South,Technology,Corporate,0.1955,0.1955,First Class,1,50016.99,42587.39,7429.6,4
+"2025-06",Q2,South,Technology,Corporate,0.1178,0.1178,Standard Class,1,34837.04,27050.25,7786.78,4
+"2025-06",Q2,South,Technology,Home Office,0.5630000000000001,0.18766666666666668,First Class,3,115787.24,97755.42,18031.83,13
+"2025-06",Q2,South,Technology,Home Office,0.4459,0.22295,Second Class,2,18984.870000000003,16562.55,2422.32,3
+"2025-06",Q2,South,Technology,Home Office,0.44389999999999996,0.22194999999999998,Standard Class,2,57975.229999999996,51560.229999999996,6415.0,7
+"2025-06",Q2,West,Furniture,Consumer,0.1372,0.1372,First Class,1,27344.96,22380.39,4964.57,4
+"2025-06",Q2,West,Furniture,Consumer,0.1289,0.1289,Same Day,1,9763.29,7914.66,1848.63,3
+"2025-06",Q2,West,Furniture,Consumer,0.5054000000000001,0.16846666666666668,Standard Class,3,33946.56,29114.62,4831.9400000000005,10
+"2025-06",Q2,West,Furniture,Corporate,0.146,0.146,First Class,1,47865.19,39579.78,8285.41,4
+"2025-06",Q2,West,Furniture,Corporate,0.1493,0.1493,Same Day,1,42974.3,35674.22,7300.08,5
+"2025-06",Q2,West,Furniture,Corporate,0.0732,0.0732,Second Class,1,46007.2,35054.7,10952.49,4
+"2025-06",Q2,West,Furniture,Corporate,0.42000000000000004,0.14,Standard Class,3,142034.54,115990.77,26043.77,14
+"2025-06",Q2,West,Furniture,Home Office,0.3431,0.17155,First Class,2,94470.62,79876.01999999999,14594.599999999999,8
+"2025-06",Q2,West,Furniture,Home Office,0.124,0.124,Standard Class,1,10476.09,8445.02,2031.07,3
+"2025-06",Q2,West,Office Supplies,Consumer,0.1995,0.1995,First Class,1,13697.66,11130.42,2567.24,4
+"2025-06",Q2,West,Office Supplies,Consumer,0.1466,0.0733,Same Day,2,25801.440000000002,18454.06,7347.39,9
+"2025-06",Q2,West,Office Supplies,Consumer,1.2249,0.1531125,Standard Class,8,60101.38,46218.11,13883.27,21
+"2025-06",Q2,West,Office Supplies,Corporate,0.1227,0.1227,Standard Class,1,6807.69,5047.23,1760.46,3
+"2025-06",Q2,West,Office Supplies,Home Office,0.169,0.169,Standard Class,1,10600.01,8297.09,2302.93,3
+"2025-06",Q2,West,Technology,Consumer,0.0638,0.0638,First Class,1,32194.15,23325.03,8869.12,5
+"2025-06",Q2,West,Technology,Consumer,0.0296,0.0296,Same Day,1,14751.38,10311.37,4440.02,2
+"2025-06",Q2,West,Technology,Consumer,0.6919,0.172975,Standard Class,4,87692.04000000001,71541.6,16150.439999999999,15
+"2025-06",Q2,West,Technology,Corporate,0.2285,0.11425,First Class,2,74310.45999999999,55437.38,18873.08,7
+"2025-06",Q2,West,Technology,Corporate,0.0926,0.0926,Same Day,1,38473.21,28759.73,9713.48,4
+"2025-06",Q2,West,Technology,Corporate,0.0952,0.0952,Standard Class,1,27330.2,20489.47,6840.73,4
+"2025-06",Q2,West,Technology,Home Office,0.1479,0.1479,Standard Class,1,28619.08,22781.0,5838.09,6
+"2025-07",Q3,East,Furniture,Consumer,0.2072,0.06906666666666667,First Class,3,64566.6,48033.009999999995,16533.6,9
+"2025-07",Q3,East,Furniture,Consumer,0.5621,0.140525,Second Class,4,69319.61,58810.74,10508.87,10
+"2025-07",Q3,East,Furniture,Consumer,0.6982,0.13964000000000001,Standard Class,5,80095.06,65044.89,15050.17,16
+"2025-07",Q3,East,Furniture,Corporate,0.0885,0.0885,Second Class,1,84095.16,64506.74,19588.41,6
+"2025-07",Q3,East,Furniture,Corporate,0.2129,0.2129,Standard Class,1,23173.24,20586.29,2586.95,4
+"2025-07",Q3,East,Furniture,Home Office,0.1608,0.1608,First Class,1,5264.68,4386.28,878.4,1
+"2025-07",Q3,East,Furniture,Home Office,0.3407,0.17035,Second Class,2,82737.43000000001,69608.85,13128.58,8
+"2025-07",Q3,East,Furniture,Home Office,0.1139,0.1139,Standard Class,1,13988.78,11038.18,2950.6,2
+"2025-07",Q3,East,Office Supplies,Consumer,0.12,0.12,First Class,1,9045.15,6619.47,2425.69,4
+"2025-07",Q3,East,Office Supplies,Consumer,0.3184,0.1592,Second Class,2,19611.15,14978.49,4632.66,8
+"2025-07",Q3,East,Office Supplies,Consumer,0.0774,0.0774,Standard Class,1,5749.39,4013.22,1736.17,2
+"2025-07",Q3,East,Office Supplies,Corporate,0.36719999999999997,0.18359999999999999,First Class,2,19519.04,15011.56,4507.48,9
+"2025-07",Q3,East,Office Supplies,Corporate,0.0911,0.0911,Second Class,1,33727.09,23897.17,9829.93,4
+"2025-07",Q3,East,Office Supplies,Corporate,0.5816,0.1454,Standard Class,4,73927.21,55199.58,18727.61,14
+"2025-07",Q3,East,Office Supplies,Home Office,0.1425,0.1425,First Class,1,17003.22,12769.91,4233.31,4
+"2025-07",Q3,East,Office Supplies,Home Office,0.1987,0.09935,Standard Class,2,23424.51,16761.98,6662.53,7
+"2025-07",Q3,East,Technology,Consumer,0.3624,0.1812,Same Day,2,47666.59,38893.86,8772.73,4
+"2025-07",Q3,East,Technology,Consumer,0.1179,0.1179,Second Class,1,14870.92,11321.6,3549.32,2
+"2025-07",Q3,East,Technology,Consumer,0.2514,0.0838,Standard Class,3,45973.369999999995,34222.41,11750.95,5
+"2025-07",Q3,East,Technology,Corporate,0.2683,0.13415,First Class,2,115803.01000000001,90232.54000000001,25570.47,8
+"2025-07",Q3,East,Technology,Corporate,0.31120000000000003,0.10373333333333334,Standard Class,3,102051.79000000001,75476.85,26574.94,11
+"2025-07",Q3,East,Technology,Home Office,0.2078,0.1039,Second Class,2,49274.4,36709.85,12564.55,9
+"2025-07",Q3,East,Technology,Home Office,0.1565,0.1565,Standard Class,1,16856.44,13421.05,3435.39,2
+"2025-07",Q3,North,Furniture,Consumer,0.272,0.136,First Class,2,27444.809999999998,22220.620000000003,5224.1900000000005,6
+"2025-07",Q3,North,Furniture,Consumer,0.23070000000000002,0.11535000000000001,Standard Class,2,76274.88,60616.759999999995,15658.119999999999,4
+"2025-07",Q3,North,Furniture,Corporate,0.2097,0.2097,First Class,1,66321.21,58673.9,7647.31,4
+"2025-07",Q3,North,Furniture,Corporate,0.1518,0.1518,Standard Class,1,103306.92,85161.31,18145.61,5
+"2025-07",Q3,North,Furniture,Home Office,0.6414,0.16035,Standard Class,4,53092.83,43821.72,9271.119999999999,11
+"2025-07",Q3,North,Office Supplies,Consumer,0.1315,0.1315,First Class,1,4518.64,3350.72,1167.92,3
+"2025-07",Q3,North,Office Supplies,Consumer,0.195,0.195,Same Day,1,6775.8,5420.61,1355.19,3
+"2025-07",Q3,North,Office Supplies,Consumer,0.2475,0.0825,Second Class,3,44474.979999999996,30642.43,13832.560000000001,12
+"2025-07",Q3,North,Office Supplies,Consumer,0.1355,0.1355,Standard Class,1,6502.68,4844.37,1658.31,2
+"2025-07",Q3,North,Office Supplies,Corporate,0.157,0.0785,First Class,2,47557.76,33345.9,14211.86,8
+"2025-07",Q3,North,Office Supplies,Corporate,0.0713,0.0713,Same Day,1,11261.88,7809.1,3452.78,3
+"2025-07",Q3,North,Office Supplies,Corporate,0.406,0.1015,Standard Class,4,61566.02,44409.27,17156.74,17
+"2025-07",Q3,North,Office Supplies,Home Office,0.3199,0.15995,Second Class,2,10817.84,8164.96,2652.88,4
+"2025-07",Q3,North,Technology,Consumer,0.0963,0.0963,First Class,1,4673.92,3473.34,1200.58,1
+"2025-07",Q3,North,Technology,Consumer,0.1118,0.1118,Same Day,1,23578.75,17828.3,5750.44,4
+"2025-07",Q3,North,Technology,Consumer,0.49319999999999997,0.09863999999999999,Standard Class,5,107625.01,79154.34,28470.690000000002,12
+"2025-07",Q3,North,Technology,Corporate,0.4654,0.11635,Standard Class,4,106844.48,81899.67,24944.8,12
+"2025-07",Q3,South,Furniture,Consumer,0.42600000000000005,0.21300000000000002,First Class,2,23910.510000000002,21452.66,2457.85,7
+"2025-07",Q3,South,Furniture,Consumer,0.2439,0.2439,Second Class,1,7095.69,6692.61,403.07,2
+"2025-07",Q3,South,Furniture,Consumer,2.0747,0.2593375,Standard Class,8,137679.83,133645.86,4033.9700000000003,26
+"2025-07",Q3,South,Furniture,Corporate,0.0884,0.0884,First Class,1,59711.01,46713.04,12997.98,3
+"2025-07",Q3,South,Furniture,Corporate,0.30200000000000005,0.15100000000000002,Same Day,2,109953.75,93501.20999999999,16452.54,9
+"2025-07",Q3,South,Furniture,Corporate,0.42400000000000004,0.21200000000000002,Second Class,2,277518.05,251267.39,26250.65,17
+"2025-07",Q3,South,Furniture,Corporate,0.9795,0.244875,Standard Class,4,133619.80000000002,123960.33,9659.47,18
+"2025-07",Q3,South,Furniture,Home Office,0.1861,0.1861,Same Day,1,28187.32,24698.55,3488.78,2
+"2025-07",Q3,South,Furniture,Home Office,0.35,0.35,Standard Class,1,27151.97,29791.31,-2639.34,2
+"2025-07",Q3,South,Office Supplies,Consumer,0.4001,0.20005,First Class,2,30177.449999999997,24899.260000000002,5278.19,8
+"2025-07",Q3,South,Office Supplies,Consumer,0.1763,0.1763,Same Day,1,9410.23,7504.53,1905.7,3
+"2025-07",Q3,South,Office Supplies,Consumer,1.2308000000000001,0.24616000000000002,Second Class,5,71346.98,62340.22,9006.76,18
+"2025-07",Q3,South,Office Supplies,Consumer,0.978,0.2445,Standard Class,4,35452.67,30466.64,4986.03,14
+"2025-07",Q3,South,Office Supplies,Corporate,0.317,0.317,Same Day,1,32191.58,30958.85,1232.73,7
+"2025-07",Q3,South,Office Supplies,Corporate,0.2326,0.2326,Second Class,1,13144.8,11251.06,1893.75,2
+"2025-07",Q3,South,Office Supplies,Corporate,0.9042,0.22605,Standard Class,4,72763.43,61781.0,10982.43,19
+"2025-07",Q3,South,Office Supplies,Home Office,0.595,0.2975,Second Class,2,15603.080000000002,14038.99,1564.0900000000001,4
+"2025-07",Q3,South,Office Supplies,Home Office,0.5825,0.29125,Standard Class,2,19742.62,18065.21,1677.4,5
+"2025-07",Q3,South,Technology,Consumer,0.4075,0.20375,First Class,2,43810.85,37654.29,6156.5599999999995,8
+"2025-07",Q3,South,Technology,Consumer,0.724,0.24133333333333332,Second Class,3,32906.51,29678.93,3227.56,6
+"2025-07",Q3,South,Technology,Consumer,0.7919,0.197975,Standard Class,4,51818.43,44221.009999999995,7597.429999999999,9
+"2025-07",Q3,South,Technology,Corporate,0.1257,0.1257,First Class,1,60664.19,47529.36,13134.83,5
+"2025-07",Q3,South,Technology,Home Office,0.7203,0.2401,Standard Class,3,56984.950000000004,51431.99,5552.96,11
+"2025-07",Q3,West,Furniture,Consumer,0.111,0.111,First Class,1,6951.5,5522.31,1429.19,1
+"2025-07",Q3,West,Furniture,Consumer,0.112,0.112,Second Class,1,35754.61,28433.09,7321.52,5
+"2025-07",Q3,West,Furniture,Consumer,0.4354,0.14513333333333334,Standard Class,3,89374.42,75340.38,14034.04,10
+"2025-07",Q3,West,Furniture,Corporate,0.2559,0.12795,Second Class,2,74491.15,60537.55,13953.599999999999,8
+"2025-07",Q3,West,Furniture,Corporate,0.8729,0.17458,Standard Class,5,69121.6,60397.14,8724.46,8
+"2025-07",Q3,West,Furniture,Home Office,0.1301,0.1301,Second Class,1,15144.89,12294.14,2850.75,3
+"2025-07",Q3,West,Office Supplies,Consumer,0.1644,0.1644,First Class,1,2188.83,1703.76,485.08,1
+"2025-07",Q3,West,Office Supplies,Consumer,0.2963,0.14815,Standard Class,2,48588.72,36052.49,12536.230000000001,7
+"2025-07",Q3,West,Office Supplies,Corporate,0.1461,0.07305,First Class,2,35321.270000000004,24687.0,10634.27,6
+"2025-07",Q3,West,Office Supplies,Corporate,0.28500000000000003,0.14250000000000002,Standard Class,2,18751.98,14200.07,4551.91,5
+"2025-07",Q3,West,Office Supplies,Home Office,0.3348,0.1674,Second Class,2,37998.38,30026.63,7971.76,9
+"2025-07",Q3,West,Office Supplies,Home Office,0.4079,0.20395,Standard Class,2,13919.23,11309.41,2609.8199999999997,5
+"2025-07",Q3,West,Technology,Consumer,0.1173,0.1173,First Class,1,21043.97,16171.63,4872.34,3
+"2025-07",Q3,West,Technology,Consumer,0.3638,0.1819,Second Class,2,28387.370000000003,23526.309999999998,4861.05,4
+"2025-07",Q3,West,Technology,Consumer,0.4711,0.117775,Standard Class,4,172453.52,132056.21,40397.32,21
+"2025-07",Q3,West,Technology,Corporate,0.1431,0.1431,Standard Class,1,27413.58,21700.62,5712.96,5
+"2025-07",Q3,West,Technology,Home Office,0.0895,0.0895,Second Class,1,19264.27,14351.17,4913.09,3
+"2025-07",Q3,West,Technology,Home Office,0.2469,0.2469,Standard Class,1,17761.37,15997.7,1763.67,2
+"2025-08",Q3,East,Furniture,Consumer,0.1789,0.1789,Same Day,1,24632.49,20975.41,3657.09,7
+"2025-08",Q3,East,Furniture,Consumer,0.1175,0.1175,Second Class,1,9948.89,7882.12,2066.77,3
+"2025-08",Q3,East,Furniture,Consumer,0.1878,0.1878,Standard Class,1,20339.4,17510.18,2829.22,4
+"2025-08",Q3,East,Furniture,Corporate,0.1758,0.0879,First Class,2,77318.26000000001,59461.56999999999,17856.68,6
+"2025-08",Q3,East,Furniture,Corporate,0.1362,0.1362,Second Class,1,13082.51,10589.01,2493.49,3
+"2025-08",Q3,East,Furniture,Corporate,0.049,0.049,Standard Class,1,47201.92,34702.29,12499.63,3
+"2025-08",Q3,East,Furniture,Home Office,0.1675,0.1675,Second Class,1,46868.89,39362.62,7506.27,4
+"2025-08",Q3,East,Office Supplies,Consumer,0.3387,0.16935,First Class,2,20832.82,15831.69,5001.13,6
+"2025-08",Q3,East,Office Supplies,Consumer,0.2111,0.2111,Same Day,1,6324.08,5162.43,1161.65,3
+"2025-08",Q3,East,Office Supplies,Consumer,0.4658,0.15526666666666666,Second Class,3,34512.79,26257.17,8255.61,8
+"2025-08",Q3,East,Office Supplies,Consumer,0.7741,0.15482,Standard Class,5,35432.78,26759.01,8673.77,13
+"2025-08",Q3,East,Office Supplies,Corporate,0.2283,0.11415,Standard Class,2,17097.03,12387.57,4709.45,5
+"2025-08",Q3,East,Office Supplies,Home Office,0.2504,0.1252,Second Class,2,34666.72,25011.079999999998,9655.64,6
+"2025-08",Q3,East,Office Supplies,Home Office,0.5922999999999999,0.11845999999999998,Standard Class,5,65052.719999999994,47205.77,17846.93,18
+"2025-08",Q3,East,Technology,Consumer,0.1867,0.1867,Same Day,1,55270.94,45640.25,9630.7,5
+"2025-08",Q3,East,Technology,Consumer,0.0825,0.0825,Second Class,1,12914.08,9453.39,3460.69,1
+"2025-08",Q3,East,Technology,Consumer,0.7394999999999999,0.14789999999999998,Standard Class,5,106479.95,84295.33,22184.6,11
+"2025-08",Q3,East,Technology,Corporate,0.0965,0.0965,First Class,1,30894.78,22966.31,7928.47,2
+"2025-08",Q3,East,Technology,Corporate,0.1983,0.1983,Same Day,1,16855.86,14119.96,2735.89,3
+"2025-08",Q3,East,Technology,Corporate,0.3224,0.10746666666666667,Second Class,3,113535.28,87061.33,26473.949999999997,10
+"2025-08",Q3,East,Technology,Corporate,0.061,0.061,Standard Class,1,52418.88,37490.87,14928.0,6
+"2025-08",Q3,East,Technology,Home Office,0.3852,0.1284,Standard Class,3,82004.74,62517.92,19486.82,7
+"2025-08",Q3,North,Furniture,Consumer,0.4147,0.103675,Same Day,4,77778.78,59001.4,18777.38,12
+"2025-08",Q3,North,Furniture,Consumer,0.2156,0.07186666666666668,Second Class,3,65153.86,49236.19,15917.68,9
+"2025-08",Q3,North,Furniture,Consumer,0.6103000000000001,0.12206000000000002,Standard Class,5,72324.41,57046.54,15277.869999999999,12
+"2025-08",Q3,North,Furniture,Corporate,0.0852,0.0852,First Class,1,76725.31,58640.67,18084.63,7
+"2025-08",Q3,North,Furniture,Corporate,0.122,0.122,Second Class,1,24523.65,19528.69,4994.96,4
+"2025-08",Q3,North,Furniture,Corporate,0.11950000000000001,0.059750000000000004,Standard Class,2,53627.31,39887.63,13739.68,6
+"2025-08",Q3,North,Furniture,Home Office,0.213,0.213,Same Day,1,15117.56,13430.19,1687.38,3
+"2025-08",Q3,North,Furniture,Home Office,0.0673,0.0673,Standard Class,1,22690.47,17009.68,5680.79,2
+"2025-08",Q3,North,Office Supplies,Consumer,0.3024,0.1512,First Class,2,29819.4,23726.5,6092.9,9
+"2025-08",Q3,North,Office Supplies,Consumer,0.19840000000000002,0.09920000000000001,Second Class,2,25411.94,18105.48,7306.450000000001,6
+"2025-08",Q3,North,Office Supplies,Consumer,0.4227,0.1409,Standard Class,3,28026.77,21237.15,6789.63,10
+"2025-08",Q3,North,Office Supplies,Corporate,0.43410000000000004,0.14470000000000002,Standard Class,3,51194.52,38321.26,12873.26,14
+"2025-08",Q3,North,Office Supplies,Home Office,0.1159,0.1159,Second Class,1,10760.2,7837.87,2922.33,3
+"2025-08",Q3,North,Technology,Consumer,0.1461,0.07305,Second Class,2,73975.08,53790.06999999999,20185.010000000002,7
+"2025-08",Q3,North,Technology,Consumer,0.1513,0.1513,Standard Class,1,29785.31,23570.51,6214.8,4
+"2025-08",Q3,North,Technology,Corporate,0.09230000000000001,0.046150000000000004,Second Class,2,168833.09000000003,121485.22,47347.869999999995,9
+"2025-08",Q3,North,Technology,Corporate,0.2783,0.09276666666666666,Standard Class,3,184987.47,137440.99,47546.490000000005,14
+"2025-08",Q3,North,Technology,Home Office,0.2643,0.0881,Standard Class,3,56619.119999999995,41536.06,15083.06,6
+"2025-08",Q3,South,Furniture,Consumer,0.4992,0.2496,Same Day,2,25070.06,23635.69,1434.37,4
+"2025-08",Q3,South,Furniture,Consumer,0.2719,0.2719,Second Class,1,15893.19,15567.44,325.75,2
+"2025-08",Q3,South,Furniture,Consumer,1.6748,0.23925714285714286,Standard Class,7,216031.37,203928.21,12103.15,24
+"2025-08",Q3,South,Furniture,Corporate,0.1145,0.1145,First Class,1,86295.89,69501.5,16794.39,5
+"2025-08",Q3,South,Furniture,Corporate,0.185,0.185,Same Day,1,48759.15,42667.37,6091.79,7
+"2025-08",Q3,South,Furniture,Corporate,1.4033,0.23388333333333333,Standard Class,6,247262.9,230256.19,17006.7,26
+"2025-08",Q3,South,Furniture,Home Office,0.27,0.27,First Class,1,11480.33,11215.35,264.98,2
+"2025-08",Q3,South,Furniture,Home Office,0.7136,0.23786666666666667,Standard Class,3,57267.34,52951.46,4315.889999999999,8
+"2025-08",Q3,South,Office Supplies,Consumer,0.5710999999999999,0.28554999999999997,First Class,2,13723.84,13001.529999999999,722.31,5
+"2025-08",Q3,South,Office Supplies,Consumer,0.2707,0.2707,Same Day,1,4282.73,3857.37,425.35,1
+"2025-08",Q3,South,Office Supplies,Consumer,0.7671,0.2557,Second Class,3,13602.84,11829.240000000002,1773.6,5
+"2025-08",Q3,South,Office Supplies,Consumer,1.2186000000000001,0.24372000000000002,Standard Class,5,63344.81,55553.11,7791.6900000000005,15
+"2025-08",Q3,South,Office Supplies,Corporate,0.9128000000000001,0.22820000000000001,Standard Class,4,62347.84,54037.53,8310.32,24
+"2025-08",Q3,South,Office Supplies,Home Office,0.3491,0.3491,First Class,1,12781.61,12899.04,-117.43,3
+"2025-08",Q3,South,Office Supplies,Home Office,0.3228,0.3228,Same Day,1,15476.31,15013.01,463.3,5
+"2025-08",Q3,South,Office Supplies,Home Office,0.502,0.251,Standard Class,2,34397.53,29405.52,4992.01,10
+"2025-08",Q3,South,Technology,Consumer,0.7994,0.2664666666666667,Same Day,3,77973.78,73827.56,4146.25,13
+"2025-08",Q3,South,Technology,Consumer,1.448,0.24133333333333332,Standard Class,6,110512.53,99720.34999999999,10792.19,14
+"2025-08",Q3,South,Technology,Corporate,0.44020000000000004,0.22010000000000002,Same Day,2,89619.32,78672.48999999999,10946.83,9
+"2025-08",Q3,South,Technology,Corporate,0.203,0.203,Second Class,1,32406.76,27854.97,4551.79,4
+"2025-08",Q3,South,Technology,Corporate,0.4288,0.2144,Standard Class,2,54480.95999999999,47085.729999999996,7395.219999999999,6
+"2025-08",Q3,South,Technology,Home Office,0.1988,0.1988,First Class,1,18184.92,15549.1,2635.81,4
+"2025-08",Q3,South,Technology,Home Office,0.2366,0.2366,Same Day,1,6227.99,5588.87,639.12,1
+"2025-08",Q3,South,Technology,Home Office,0.3308,0.3308,Second Class,1,31666.94,32415.34,-748.4,3
+"2025-08",Q3,South,Technology,Home Office,0.544,0.272,Standard Class,2,27060.940000000002,25025.300000000003,2035.6399999999999,4
+"2025-08",Q3,West,Furniture,Consumer,0.336,0.168,Second Class,2,60942.1,52739.880000000005,8202.210000000001,8
+"2025-08",Q3,West,Furniture,Consumer,0.9706,0.19412000000000001,Standard Class,5,103361.22,90106.04000000001,13255.18,14
+"2025-08",Q3,West,Furniture,Corporate,0.314,0.10466666666666667,Standard Class,3,100810.13,79573.03,21237.1,10
+"2025-08",Q3,West,Furniture,Home Office,0.7467,0.14934,Standard Class,5,139385.82,115620.33,23765.48,12
+"2025-08",Q3,West,Office Supplies,Consumer,0.4354,0.14513333333333334,Same Day,3,30032.76,22497.6,7535.14,8
+"2025-08",Q3,West,Office Supplies,Consumer,0.542,0.18066666666666667,Standard Class,3,25219.25,20609.59,4609.66,7
+"2025-08",Q3,West,Office Supplies,Corporate,0.1449,0.1449,First Class,1,4566.29,3473.36,1092.93,1
+"2025-08",Q3,West,Office Supplies,Corporate,0.45180000000000003,0.11295000000000001,Standard Class,4,76148.16,55600.98,20547.18,16
+"2025-08",Q3,West,Office Supplies,Home Office,0.25770000000000004,0.12885000000000002,Second Class,2,46654.020000000004,34712.44,11941.58,7
+"2025-08",Q3,West,Office Supplies,Home Office,0.695,0.17375,Standard Class,4,24097.65,18955.3,5142.35,8
+"2025-08",Q3,West,Technology,Consumer,0.1129,0.1129,First Class,1,34912.64,26695.91,8216.72,3
+"2025-08",Q3,West,Technology,Consumer,0.5038,0.10076,Same Day,5,164115.58,124250.58,39864.99,17
+"2025-08",Q3,West,Technology,Consumer,0.0493,0.0493,Second Class,1,15561.3,11103.19,4458.11,2
+"2025-08",Q3,West,Technology,Consumer,0.3486,0.11620000000000001,Standard Class,3,59498.64,45159.67,14338.98,7
+"2025-08",Q3,West,Technology,Home Office,0.168,0.168,First Class,1,29961.19,24427.87,5533.32,5
+"2025-08",Q3,West,Technology,Home Office,0.1437,0.1437,Same Day,1,25844.63,20472.65,5371.98,5
+"2025-08",Q3,West,Technology,Home Office,0.47009999999999996,0.15669999999999998,Standard Class,3,79111.75,62246.87,16864.89,11
+"2025-09",Q3,East,Furniture,Consumer,0.24919999999999998,0.08306666666666666,First Class,3,114708.25,87846.6,26861.64,10
+"2025-09",Q3,East,Furniture,Consumer,0.2798,0.09326666666666666,Second Class,3,87980.78,66648.72,21332.05,9
+"2025-09",Q3,East,Furniture,Consumer,1.1864000000000001,0.14830000000000002,Standard Class,8,239979.6,196430.06,43549.54,32
+"2025-09",Q3,East,Furniture,Corporate,0.1621,0.1621,First Class,1,34207.72,28545.89,5661.82,9
+"2025-09",Q3,East,Furniture,Corporate,0.1481,0.1481,Standard Class,1,17636.08,14475.23,3160.84,3
+"2025-09",Q3,East,Furniture,Home Office,0.0618,0.0618,Standard Class,1,64002.28,47696.66,16305.62,6
+"2025-09",Q3,East,Office Supplies,Consumer,0.1131,0.1131,Same Day,1,5378.41,3905.22,1473.19,2
+"2025-09",Q3,East,Office Supplies,Consumer,0.0887,0.0887,Second Class,1,3181.59,2248.46,933.12,1
+"2025-09",Q3,East,Office Supplies,Consumer,0.8056,0.13426666666666667,Standard Class,6,81284.61,60561.479999999996,20723.12,22
+"2025-09",Q3,East,Office Supplies,Corporate,0.027,0.027,Second Class,1,49213.04,32573.03,16640.02,5
+"2025-09",Q3,East,Office Supplies,Corporate,0.1398,0.1398,Standard Class,1,16397.66,12276.53,4121.13,5
+"2025-09",Q3,East,Office Supplies,Home Office,0.354,0.118,Standard Class,3,31188.68,22749.14,8439.54,8
+"2025-09",Q3,East,Technology,Consumer,0.0183,0.0183,Same Day,1,21239.63,14530.36,6709.27,3
+"2025-09",Q3,East,Technology,Consumer,0.4405,0.110125,Second Class,4,135917.24,102282.95999999999,33634.28,12
+"2025-09",Q3,East,Technology,Consumer,0.2611,0.08703333333333334,Standard Class,3,36597.740000000005,27208.35,9389.39,4
+"2025-09",Q3,East,Technology,Corporate,0.2914,0.1457,First Class,2,120761.93,94843.36,25918.57,10
+"2025-09",Q3,East,Technology,Corporate,0.0976,0.0976,Standard Class,1,9742.16,7250.23,2491.93,1
+"2025-09",Q3,East,Technology,Home Office,0.4053,0.20265,Standard Class,2,54552.299999999996,44658.950000000004,9893.359999999999,5
+"2025-09",Q3,North,Furniture,Consumer,0.2944,0.1472,First Class,2,77732.47,63724.22,14008.25,9
+"2025-09",Q3,North,Furniture,Consumer,0.0881,0.0881,Same Day,1,5988.2,4591.41,1396.8,1
+"2025-09",Q3,North,Furniture,Consumer,0.2168,0.2168,Second Class,1,55705.11,49728.53,5976.58,3
+"2025-09",Q3,North,Furniture,Consumer,0.5935,0.148375,Standard Class,4,109443.23999999999,89224.56,20218.67,15
+"2025-09",Q3,North,Furniture,Corporate,0.1016,0.1016,Second Class,1,22914.7,17833.57,5081.13,2
+"2025-09",Q3,North,Furniture,Corporate,0.22949999999999998,0.11474999999999999,Standard Class,2,26860.02,20866.82,5993.21,5
+"2025-09",Q3,North,Furniture,Home Office,0.14550000000000002,0.07275000000000001,First Class,2,73391.37,55357.97,18033.42,8
+"2025-09",Q3,North,Furniture,Home Office,0.116,0.116,Second Class,1,19751.11,15621.9,4129.21,2
+"2025-09",Q3,North,Furniture,Home Office,0.44,0.11,Standard Class,4,97585.69,77457.55,20128.15,15
+"2025-09",Q3,North,Office Supplies,Consumer,0.0932,0.0932,Same Day,1,10682.41,7586.6,3095.81,3
+"2025-09",Q3,North,Office Supplies,Consumer,0.1429,0.1429,Second Class,1,17321.08,13013.95,4307.14,4
+"2025-09",Q3,North,Office Supplies,Consumer,0.9251,0.13215714285714286,Standard Class,7,55592.58,42409.19,13183.4,17
+"2025-09",Q3,North,Office Supplies,Corporate,0.2949,0.14745,Standard Class,2,22530.300000000003,17059.14,5471.15,7
+"2025-09",Q3,North,Office Supplies,Home Office,0.1638,0.1638,Same Day,1,18983.44,14619.49,4363.95,3
+"2025-09",Q3,North,Office Supplies,Home Office,0.0978,0.0978,Second Class,1,14204.39,10139.78,4064.6,5
+"2025-09",Q3,North,Office Supplies,Home Office,0.4136,0.2068,Standard Class,2,10481.579999999998,8506.95,1974.64,4
+"2025-09",Q3,North,Technology,Consumer,0.0576,0.0288,Second Class,2,27087.72,18697.41,8390.32,3
+"2025-09",Q3,North,Technology,Consumer,0.2445,0.12225,Standard Class,2,76739.25,58184.58,18554.68,6
+"2025-09",Q3,North,Technology,Corporate,0.0565,0.0565,Second Class,1,39281.13,27962.2,11318.93,3
+"2025-09",Q3,North,Technology,Corporate,0.567,0.14175,Standard Class,4,144610.44,113089.75,31520.69,13
+"2025-09",Q3,North,Technology,Home Office,0.0601,0.0601,First Class,1,31041.22,22180.74,8860.48,3
+"2025-09",Q3,North,Technology,Home Office,0.2852,0.1426,Standard Class,2,38351.56,30245.97,8105.59,4
+"2025-09",Q3,South,Furniture,Consumer,1.0008,0.2502,Second Class,4,82486.39,79940.9,2545.5,13
+"2025-09",Q3,South,Furniture,Consumer,2.1648,0.24053333333333335,Standard Class,9,230457.54,223691.58000000002,6765.97,29
+"2025-09",Q3,South,Furniture,Corporate,0.7151000000000001,0.2383666666666667,First Class,3,100518.3,94469.45999999999,6048.84,9
+"2025-09",Q3,South,Furniture,Corporate,0.3798,0.1899,Same Day,2,170733.3,151071.93,19661.38,9
+"2025-09",Q3,South,Furniture,Corporate,0.6282,0.2094,Standard Class,3,100787.26,93022.04000000001,7765.21,12
+"2025-09",Q3,South,Furniture,Home Office,0.206,0.206,First Class,1,3524.69,3166.08,358.61,1
+"2025-09",Q3,South,Furniture,Home Office,0.243,0.243,Second Class,1,17461.92,16450.2,1011.72,4
+"2025-09",Q3,South,Furniture,Home Office,0.7145,0.23816666666666667,Standard Class,3,57733.98,53020.85,4713.13,9
+"2025-09",Q3,South,Office Supplies,Consumer,0.8214,0.2738,Same Day,3,39375.740000000005,35734.64,3641.1,11
+"2025-09",Q3,South,Office Supplies,Consumer,1.0682,0.26705,Second Class,4,34000.57,30336.15,3664.4100000000003,12
+"2025-09",Q3,South,Office Supplies,Consumer,2.1573,0.23970000000000002,Standard Class,9,73616.48999999999,63506.909999999996,10109.58,22
+"2025-09",Q3,South,Office Supplies,Corporate,0.7488,0.24960000000000002,Same Day,3,28242.95,24616.88,3626.07,10
+"2025-09",Q3,South,Office Supplies,Corporate,0.4304,0.2152,Standard Class,2,43192.369999999995,35767.46,7424.91,12
+"2025-09",Q3,South,Office Supplies,Home Office,0.619,0.3095,Second Class,2,24221.66,23225.97,995.68,6
+"2025-09",Q3,South,Office Supplies,Home Office,0.6296,0.20986666666666667,Standard Class,3,27428.85,22702.91,4725.93,8
+"2025-09",Q3,South,Technology,Consumer,0.4445,0.22225,First Class,2,32163.769999999997,28308.36,3855.41,7
+"2025-09",Q3,South,Technology,Consumer,0.1675,0.1675,Same Day,1,19691.04,16202.58,3488.46,5
+"2025-09",Q3,South,Technology,Consumer,0.2835,0.2835,Second Class,1,68573.27,65564.39,3008.88,6
+"2025-09",Q3,South,Technology,Consumer,0.5579000000000001,0.27895000000000003,Standard Class,2,48653.53,45734.65,2918.88,6
+"2025-09",Q3,South,Technology,Corporate,0.4928,0.2464,First Class,2,24570.800000000003,22232.92,2337.88,3
+"2025-09",Q3,South,Technology,Corporate,0.1687,0.1687,Same Day,1,9728.29,8016.37,1711.92,1
+"2025-09",Q3,South,Technology,Corporate,0.2514,0.2514,Second Class,1,42689.51,39064.77,3624.75,5
+"2025-09",Q3,South,Technology,Corporate,0.1448,0.1448,Standard Class,1,49804.28,39894.13,9910.15,4
+"2025-09",Q3,South,Technology,Home Office,0.2952,0.2952,Second Class,1,24309.64,23626.29,683.35,4
+"2025-09",Q3,West,Furniture,Consumer,0.5825,0.1165,First Class,5,98968.21,78540.74,20427.46,9
+"2025-09",Q3,West,Furniture,Consumer,0.5547,0.18489999999999998,Same Day,3,53601.31,46681.24,6920.08,11
+"2025-09",Q3,West,Furniture,Consumer,0.33809999999999996,0.16904999999999998,Second Class,2,48641.96,41764.83,6877.14,6
+"2025-09",Q3,West,Furniture,Consumer,0.5412,0.1353,Standard Class,4,42124.39,34513.15,7611.24,9
+"2025-09",Q3,West,Furniture,Corporate,0.358,0.179,Same Day,2,76421.58,62650.729999999996,13770.84,8
+"2025-09",Q3,West,Furniture,Corporate,0.7493000000000001,0.14986000000000002,Second Class,5,257301.21,214603.94,42697.28,24
+"2025-09",Q3,West,Furniture,Corporate,0.6019,0.20063333333333333,Standard Class,3,146099.12,130184.86,15914.27,19
+"2025-09",Q3,West,Furniture,Home Office,0.1414,0.1414,Second Class,1,26579.51,21862.14,4717.37,5
+"2025-09",Q3,West,Office Supplies,Consumer,0.32120000000000004,0.16060000000000002,Second Class,2,20635.35,15909.22,4726.13,5
+"2025-09",Q3,West,Office Supplies,Consumer,0.9289000000000001,0.15481666666666669,Standard Class,6,59399.57,45441.95,13957.63,16
+"2025-09",Q3,West,Office Supplies,Corporate,0.1557,0.1557,First Class,1,21677.13,16699.03,4978.1,3
+"2025-09",Q3,West,Office Supplies,Corporate,0.4548,0.15159999999999998,Second Class,3,45604.1,34608.81,10995.29,11
+"2025-09",Q3,West,Office Supplies,Corporate,0.9093,0.18186,Standard Class,5,127616.35,100622.68000000001,26993.68,23
+"2025-09",Q3,West,Office Supplies,Home Office,0.241,0.241,Second Class,1,9739.85,8346.61,1393.24,4
+"2025-09",Q3,West,Office Supplies,Home Office,0.1654,0.1654,Standard Class,1,2596.1,2023.31,572.79,1
+"2025-09",Q3,West,Technology,Consumer,0.4078,0.13593333333333332,Standard Class,3,89225.28,73852.23,15373.039999999999,11
+"2025-09",Q3,West,Technology,Corporate,0.18430000000000002,0.09215000000000001,First Class,2,102520.07,76913.85,25606.22,10
+"2025-09",Q3,West,Technology,Corporate,0.35309999999999997,0.17654999999999998,Standard Class,2,127110.07999999999,101914.86,25195.21,9
+"2025-09",Q3,West,Technology,Home Office,0.1219,0.1219,Same Day,1,7932.17,6127.62,1804.54,2
+"2025-09",Q3,West,Technology,Home Office,0.1155,0.1155,Standard Class,1,7657.66,5872.61,1785.04,1
+"2025-10",Q4,East,Furniture,Consumer,0.224,0.224,First Class,1,24241.23,21841.75,2399.48,5
+"2025-10",Q4,East,Furniture,Consumer,0.2622,0.1311,Same Day,2,76726.8,60173.79,16553.02,8
+"2025-10",Q4,East,Furniture,Consumer,0.1567,0.1567,Second Class,1,5860.24,4859.02,1001.22,1
+"2025-10",Q4,East,Furniture,Consumer,0.0465,0.0465,Standard Class,1,38644.27,28338.02,10306.25,4
+"2025-10",Q4,East,Furniture,Corporate,0.1275,0.1275,First Class,1,39126.55,31354.7,7771.84,3
+"2025-10",Q4,East,Furniture,Corporate,0.101,0.101,Same Day,1,70129.67,54544.96,15584.71,5
+"2025-10",Q4,East,Furniture,Corporate,0.3724,0.0931,Standard Class,4,148968.63,116218.0,32750.64,18
+"2025-10",Q4,East,Furniture,Home Office,0.1551,0.1551,Same Day,1,32060.93,26531.21,5529.72,4
+"2025-10",Q4,East,Furniture,Home Office,0.27749999999999997,0.13874999999999998,Standard Class,2,77734.69,62636.740000000005,15097.94,8
+"2025-10",Q4,East,Office Supplies,Consumer,0.2616,0.1308,First Class,2,24013.510000000002,17793.64,6219.87,6
+"2025-10",Q4,East,Office Supplies,Consumer,0.1637,0.1637,Second Class,1,11433.38,8803.94,2629.44,4
+"2025-10",Q4,East,Office Supplies,Consumer,0.3404,0.0851,Standard Class,4,18513.34,13229.26,5284.08,5
+"2025-10",Q4,East,Office Supplies,Corporate,0.2634,0.1317,Second Class,2,32184.840000000004,23931.75,8253.09,7
+"2025-10",Q4,East,Office Supplies,Corporate,0.2832,0.1416,Standard Class,2,67621.09,50859.22,16761.870000000003,11
+"2025-10",Q4,East,Office Supplies,Home Office,0.0879,0.0879,Second Class,1,3416.07,2411.93,1004.14,2
+"2025-10",Q4,East,Office Supplies,Home Office,0.1198,0.1198,Standard Class,1,14434.02,10560.61,3873.41,3
+"2025-10",Q4,East,Technology,Consumer,0.111,0.111,First Class,1,21099.77,15939.07,5160.69,2
+"2025-10",Q4,East,Technology,Consumer,0.2965,0.14825,Same Day,2,22362.13,17586.08,4776.05,3
+"2025-10",Q4,East,Technology,Consumer,0.2096,0.1048,Second Class,2,46004.07,34352.7,11651.359999999999,8
+"2025-10",Q4,East,Technology,Consumer,0.21950000000000003,0.10975000000000001,Standard Class,2,47904.42,35842.759999999995,12061.67,7
+"2025-10",Q4,East,Technology,Corporate,0.1091,0.1091,First Class,1,29080.2,21922.11,7158.08,2
+"2025-10",Q4,East,Technology,Corporate,0.30910000000000004,0.15455000000000002,Second Class,2,91935.53,74567.29999999999,17368.22,8
+"2025-10",Q4,East,Technology,Corporate,0.2874,0.1437,Standard Class,2,102331.85,81300.93,21030.92,9
+"2025-10",Q4,East,Technology,Home Office,0.1667,0.1667,Same Day,1,56420.99,45475.06,10945.93,4
+"2025-10",Q4,East,Technology,Home Office,0.3281,0.16405,Standard Class,2,38322.05,30766.92,7555.13,6
+"2025-10",Q4,North,Furniture,Consumer,0.2601,0.0867,First Class,3,53263.81,41642.64,11621.17,8
+"2025-10",Q4,North,Furniture,Consumer,0.30979999999999996,0.15489999999999998,Second Class,2,31821.02,25859.85,5961.18,4
+"2025-10",Q4,North,Furniture,Consumer,0.48219999999999996,0.1607333333333333,Standard Class,3,30028.56,24355.51,5673.05,5
+"2025-10",Q4,North,Furniture,Corporate,0.0893,0.0893,First Class,1,15469.09,11876.82,3592.26,3
+"2025-10",Q4,North,Furniture,Corporate,0.1306,0.1306,Same Day,1,26388.83,21221.72,5167.11,3
+"2025-10",Q4,North,Furniture,Corporate,0.22,0.11,Standard Class,2,80313.2,63054.42,17258.77,11
+"2025-10",Q4,North,Furniture,Home Office,0.1405,0.1405,First Class,1,77276.2,62865.9,14410.3,5
+"2025-10",Q4,North,Furniture,Home Office,0.2259,0.11295,Same Day,2,21312.79,17112.67,4200.13,5
+"2025-10",Q4,North,Office Supplies,Consumer,0.1131,0.05655,Same Day,2,43672.1,30103.940000000002,13568.15,9
+"2025-10",Q4,North,Office Supplies,Consumer,0.1208,0.1208,Second Class,1,16928.51,12399.8,4528.71,5
+"2025-10",Q4,North,Office Supplies,Consumer,0.5275,0.1055,Standard Class,5,44395.29,32705.93,11689.36,12
+"2025-10",Q4,North,Office Supplies,Corporate,0.1178,0.1178,Same Day,1,22192.01,16199.79,5992.22,5
+"2025-10",Q4,North,Office Supplies,Corporate,0.3026,0.10086666666666666,Standard Class,3,131345.77,94365.91,36979.86,19
+"2025-10",Q4,North,Office Supplies,Home Office,0.1148,0.1148,Second Class,1,8803.77,6404.67,2399.1,2
+"2025-10",Q4,North,Office Supplies,Home Office,0.1323,0.1323,Standard Class,1,7546.21,5600.83,1945.39,5
+"2025-10",Q4,North,Technology,Consumer,0.1473,0.1473,Second Class,1,31540.63,24840.81,6699.82,4
+"2025-10",Q4,North,Technology,Consumer,0.32489999999999997,0.08122499999999999,Standard Class,4,56480.01,41063.11,15416.9,10
+"2025-10",Q4,North,Technology,Corporate,0.1105,0.1105,First Class,1,46636.75,35211.57,11425.18,4
+"2025-10",Q4,North,Technology,Corporate,0.2154,0.0718,Second Class,3,104946.03,75803.35,29142.67,8
+"2025-10",Q4,North,Technology,Corporate,1.0134,0.14477142857142858,Standard Class,7,177470.01,140327.79,37142.2,22
+"2025-10",Q4,North,Technology,Home Office,0.2802,0.1401,Standard Class,2,14497.83,11267.08,3230.75,3
+"2025-10",Q4,South,Furniture,Consumer,0.9631000000000001,0.24077500000000002,First Class,4,112462.37,105963.54,6498.84,13
+"2025-10",Q4,South,Furniture,Consumer,0.5656,0.2828,Same Day,2,30512.260000000002,30073.690000000002,438.57000000000005,8
+"2025-10",Q4,South,Furniture,Consumer,0.196,0.196,Second Class,1,14423.79,12794.57,1629.22,3
+"2025-10",Q4,South,Furniture,Consumer,1.3967,0.23278333333333334,Standard Class,6,121227.89,110722.38,10505.51,16
+"2025-10",Q4,South,Furniture,Corporate,0.9258,0.23145,Standard Class,4,131933.08000000002,119907.79999999999,12025.28,21
+"2025-10",Q4,South,Furniture,Home Office,0.3343,0.3343,Second Class,1,11605.09,12433.22,-828.13,1
+"2025-10",Q4,South,Furniture,Home Office,0.2682,0.2682,Standard Class,1,3322.14,3237.55,84.59,1
+"2025-10",Q4,South,Office Supplies,Consumer,0.2453,0.2453,First Class,1,9430.24,8207.85,1222.39,2
+"2025-10",Q4,South,Office Supplies,Consumer,0.2613,0.2613,Same Day,1,7875.59,7003.72,871.88,4
+"2025-10",Q4,South,Office Supplies,Consumer,0.5175000000000001,0.25875000000000004,Second Class,2,26336.04,23146.870000000003,3189.1800000000003,9
+"2025-10",Q4,South,Office Supplies,Consumer,1.9846,0.2835142857142857,Standard Class,7,88101.64,80799.28,7302.34,28
+"2025-10",Q4,South,Office Supplies,Corporate,0.9351,0.31170000000000003,First Class,3,25303.989999999998,24321.690000000002,982.31,9
+"2025-10",Q4,South,Office Supplies,Corporate,1.2326,0.24652,Standard Class,5,98986.61,86907.68,12078.94,21
+"2025-10",Q4,South,Office Supplies,Home Office,0.2813,0.2813,First Class,1,15629.8,14284.86,1344.95,5
+"2025-10",Q4,South,Office Supplies,Home Office,0.285,0.285,Second Class,1,9567.12,8788.86,778.26,3
+"2025-10",Q4,South,Office Supplies,Home Office,0.3005,0.3005,Standard Class,1,19683.33,18484.12,1199.21,4
+"2025-10",Q4,South,Technology,Consumer,0.4931,0.24655,First Class,2,13865.759999999998,12559.9,1305.86,3
+"2025-10",Q4,South,Technology,Consumer,0.2913,0.2913,Second Class,1,17926.8,17326.93,599.87,3
+"2025-10",Q4,South,Technology,Consumer,0.9935,0.248375,Standard Class,4,72953.66,67239.23,5714.43,12
+"2025-10",Q4,South,Technology,Corporate,0.5297,0.26485,First Class,2,34164.56,31932.69,2231.86,6
+"2025-10",Q4,South,Technology,Corporate,0.1611,0.1611,Same Day,1,39691.69,32413.32,7278.37,4
+"2025-10",Q4,South,Technology,Corporate,0.3257,0.3257,Second Class,1,39989.06,40623.07,-634.0,5
+"2025-10",Q4,South,Technology,Corporate,0.2302,0.2302,Standard Class,1,51652.2,45962.61,5689.59,4
+"2025-10",Q4,South,Technology,Home Office,0.3742,0.1871,Second Class,2,46797.42,39444.59,7352.82,8
+"2025-10",Q4,South,Technology,Home Office,0.4882,0.2441,Standard Class,2,30707.28,27720.57,2986.7,5
+"2025-10",Q4,West,Furniture,Consumer,0.1276,0.1276,Same Day,1,13916.14,11265.43,2650.71,4
+"2025-10",Q4,West,Furniture,Consumer,0.32999999999999996,0.16499999999999998,Second Class,2,21501.760000000002,18793.49,2708.27,4
+"2025-10",Q4,West,Furniture,Consumer,0.7971,0.15942,Standard Class,5,106727.01999999999,89368.45999999999,17358.56,16
+"2025-10",Q4,West,Furniture,Corporate,0.1052,0.1052,First Class,1,54484.91,43001.98,11482.93,6
+"2025-10",Q4,West,Furniture,Corporate,0.3423,0.1141,Standard Class,3,147647.41999999998,117136.48999999999,30510.920000000002,13
+"2025-10",Q4,West,Furniture,Home Office,0.1917,0.1917,Second Class,1,16095.87,14063.08,2032.79,4
+"2025-10",Q4,West,Furniture,Home Office,0.2679,0.13395,Standard Class,2,26319.300000000003,21333.57,4985.719999999999,4
+"2025-10",Q4,West,Office Supplies,Consumer,0.194,0.194,First Class,1,7061.25,5698.7,1362.55,2
+"2025-10",Q4,West,Office Supplies,Consumer,0.1223,0.1223,Same Day,1,10933.11,8101.83,2831.28,3
+"2025-10",Q4,West,Office Supplies,Consumer,0.5815,0.1163,Second Class,5,67153.1,49718.94,17434.17,18
+"2025-10",Q4,West,Office Supplies,Consumer,0.4495,0.112375,Standard Class,4,45569.79,33721.92,11847.87,13
+"2025-10",Q4,West,Office Supplies,Corporate,0.1724,0.1724,Same Day,1,9123.0,7170.21,1952.79,3
+"2025-10",Q4,West,Office Supplies,Corporate,0.20070000000000002,0.10035000000000001,Second Class,2,41725.72,30012.41,11713.31,10
+"2025-10",Q4,West,Office Supplies,Corporate,0.0987,0.0987,Standard Class,1,8810.91,6358.76,2452.14,3
+"2025-10",Q4,West,Office Supplies,Home Office,0.3468,0.1156,Standard Class,3,23441.149999999998,17027.98,6413.16,5
+"2025-10",Q4,West,Technology,Consumer,0.1762,0.1762,First Class,1,23106.09,19025.92,4080.18,3
+"2025-10",Q4,West,Technology,Consumer,0.5669,0.18896666666666664,Second Class,3,105495.29,88479.31,17015.98,11
+"2025-10",Q4,West,Technology,Consumer,0.4248,0.1416,Standard Class,3,51741.8,41039.05,10702.75,7
+"2025-10",Q4,West,Technology,Corporate,0.1463,0.1463,First Class,1,33989.41,27007.69,6981.72,3
+"2025-10",Q4,West,Technology,Corporate,0.164,0.164,Second Class,1,61247.2,49693.9,11553.29,5
+"2025-10",Q4,West,Technology,Home Office,0.3357,0.16785,First Class,2,61186.229999999996,49904.41,11281.83,9
+"2025-11",Q4,East,Furniture,Consumer,0.3903,0.19515,First Class,2,65863.72,57093.340000000004,8770.39,6
+"2025-11",Q4,East,Furniture,Consumer,0.10669999999999999,0.053349999999999995,Second Class,2,26688.46,19383.04,7305.4,7
+"2025-11",Q4,East,Furniture,Consumer,0.3038,0.10126666666666667,Standard Class,3,54124.75,41851.74,12273.0,10
+"2025-11",Q4,East,Furniture,Corporate,0.265,0.1325,Same Day,2,62216.14,50116.82,12099.31,9
+"2025-11",Q4,East,Furniture,Corporate,0.16,0.16,Second Class,1,46778.78,38935.66,7843.13,3
+"2025-11",Q4,East,Furniture,Corporate,0.5944,0.1486,Standard Class,4,82537.62999999999,67621.06,14916.56,13
+"2025-11",Q4,East,Furniture,Home Office,0.1691,0.1691,First Class,1,25291.25,21282.24,4009.01,3
+"2025-11",Q4,East,Furniture,Home Office,0.1362,0.1362,Standard Class,1,37023.41,29970.07,7053.35,5
+"2025-11",Q4,East,Office Supplies,Consumer,0.0189,0.0189,Same Day,1,4281.28,2810.34,1470.94,1
+"2025-11",Q4,East,Office Supplies,Consumer,0.6583,0.13166,Standard Class,5,58110.95,42635.86,15475.09,14
+"2025-11",Q4,East,Office Supplies,Corporate,0.1087,0.1087,First Class,1,5552.84,4012.02,1540.82,2
+"2025-11",Q4,East,Office Supplies,Corporate,0.2992,0.1496,Second Class,2,40737.399999999994,31177.14,9560.26,8
+"2025-11",Q4,East,Office Supplies,Corporate,0.1278,0.1278,Standard Class,1,9896.27,7306.73,2589.54,2
+"2025-11",Q4,East,Office Supplies,Home Office,0.3779,0.18895,Standard Class,2,50089.32,37525.36,12563.96,8
+"2025-11",Q4,East,Technology,Consumer,0.2661,0.0887,First Class,3,73155.87,53305.39,19850.48,11
+"2025-11",Q4,East,Technology,Consumer,0.2497,0.12485,Standard Class,2,54130.58,41885.979999999996,12244.61,7
+"2025-11",Q4,East,Technology,Home Office,0.1643,0.1643,Second Class,1,33622.24,27021.65,6600.6,2
+"2025-11",Q4,East,Technology,Home Office,0.22260000000000002,0.11130000000000001,Standard Class,2,42985.08,32193.76,10791.32,5
+"2025-11",Q4,North,Furniture,Consumer,0.1869,0.1869,Same Day,1,29683.38,25526.36,4157.02,3
+"2025-11",Q4,North,Furniture,Consumer,0.1443,0.1443,Second Class,1,13408.01,10955.52,2452.5,2
+"2025-11",Q4,North,Furniture,Consumer,0.6473,0.10788333333333333,Standard Class,6,111290.83,87027.12,24263.72,14
+"2025-11",Q4,North,Furniture,Corporate,0.2797,0.13985,First Class,2,205289.16000000003,168796.51,36492.659999999996,8
+"2025-11",Q4,North,Furniture,Corporate,0.429,0.10725,Same Day,4,181979.80000000002,141290.77,40689.020000000004,16
+"2025-11",Q4,North,Furniture,Corporate,0.21539999999999998,0.07179999999999999,Standard Class,3,180161.36,135052.52,45108.82,15
+"2025-11",Q4,North,Furniture,Home Office,0.1525,0.1525,Same Day,1,27169.74,22416.57,4753.17,3
+"2025-11",Q4,North,Furniture,Home Office,0.1386,0.1386,Standard Class,1,31075.07,25223.26,5851.82,3
+"2025-11",Q4,North,Office Supplies,Consumer,0.1923,0.1923,Same Day,1,11687.95,9319.56,2368.39,3
+"2025-11",Q4,North,Office Supplies,Consumer,1.0982,0.1568857142857143,Standard Class,7,90934.08,69455.15,21478.94,17
+"2025-11",Q4,North,Office Supplies,Corporate,0.1243,0.1243,Second Class,1,20245.56,14889.42,5356.15,4
+"2025-11",Q4,North,Office Supplies,Corporate,0.4562,0.11405,Standard Class,4,62609.56,45686.93,16922.63,14
+"2025-11",Q4,North,Office Supplies,Home Office,0.1189,0.1189,First Class,1,23034.05,16834.87,6199.18,4
+"2025-11",Q4,North,Office Supplies,Home Office,0.1827,0.1827,Standard Class,1,10762.09,8480.29,2281.79,2
+"2025-11",Q4,North,Technology,Consumer,0.33099999999999996,0.11033333333333332,First Class,3,55173.740000000005,40947.67,14226.07,4
+"2025-11",Q4,North,Technology,Consumer,0.1474,0.1474,Same Day,1,8044.0,6336.46,1707.55,2
+"2025-11",Q4,North,Technology,Consumer,0.1835,0.09175,Second Class,2,27201.059999999998,20053.31,7147.74,4
+"2025-11",Q4,North,Technology,Consumer,0.1622,0.0811,Standard Class,2,94734.83,70477.37,24257.47,10
+"2025-11",Q4,North,Technology,Corporate,0.0,0.0,Same Day,1,62172.42,41755.0,20417.42,6
+"2025-11",Q4,North,Technology,Corporate,0.3548,0.11826666666666667,Second Class,3,144944.99000000002,111772.83,33172.17,11
+"2025-11",Q4,North,Technology,Home Office,0.2956,0.1478,First Class,2,64633.0,50842.74,13790.26,7
+"2025-11",Q4,North,Technology,Home Office,0.4813,0.120325,Second Class,4,136063.65,103729.76000000001,32333.89,12
+"2025-11",Q4,North,Technology,Home Office,0.0951,0.0951,Standard Class,1,28516.85,21165.06,7351.79,2
+"2025-11",Q4,South,Furniture,Consumer,0.1882,0.1882,First Class,1,23977.84,21065.57,2912.26,3
+"2025-11",Q4,South,Furniture,Consumer,1.0463,0.20926,Standard Class,5,70830.28,64190.2,6640.09,14
+"2025-11",Q4,South,Furniture,Corporate,0.40569999999999995,0.20284999999999997,Second Class,2,36981.2,33479.7,3501.49,5
+"2025-11",Q4,South,Furniture,Corporate,2.0061,0.2507625,Standard Class,8,233663.72,221543.71,12119.99,32
+"2025-11",Q4,South,Furniture,Home Office,0.44830000000000003,0.22415000000000002,Second Class,2,33747.32,30525.96,3221.3599999999997,5
+"2025-11",Q4,South,Furniture,Home Office,0.2549,0.2549,Standard Class,1,3838.89,3674.37,164.52,1
+"2025-11",Q4,South,Office Supplies,Consumer,0.9402,0.23505,First Class,4,30232.9,25901.57,4331.33,8
+"2025-11",Q4,South,Office Supplies,Consumer,0.5316,0.2658,Second Class,2,12901.34,11624.150000000001,1277.19,6
+"2025-11",Q4,South,Office Supplies,Consumer,1.4513,0.24188333333333334,Standard Class,6,48095.73,41418.1,6677.65,17
+"2025-11",Q4,South,Office Supplies,Corporate,1.2759,0.25518,Standard Class,5,76762.68000000001,67053.16,9709.52,21
+"2025-11",Q4,South,Office Supplies,Home Office,1.0703,0.21406,Standard Class,5,41403.67,35193.72,6209.97,14
+"2025-11",Q4,South,Technology,Consumer,0.2189,0.2189,First Class,1,11922.37,10455.86,1466.5,1
+"2025-11",Q4,South,Technology,Consumer,0.1418,0.1418,Same Day,1,92458.31,73805.31,18653.0,5
+"2025-11",Q4,South,Technology,Consumer,1.04,0.20800000000000002,Second Class,5,199455.77000000002,171899.61000000002,27556.18,20
+"2025-11",Q4,South,Technology,Consumer,0.8863,0.221575,Standard Class,4,76268.56,68388.13,7880.42,11
+"2025-11",Q4,South,Technology,Corporate,0.7641,0.191025,First Class,4,196381.29,163246.54,33134.76,18
+"2025-11",Q4,South,Technology,Corporate,0.2153,0.2153,Second Class,1,86948.94,75901.21,11047.73,8
+"2025-11",Q4,South,Technology,Corporate,1.0925,0.2185,Standard Class,5,186004.95,164133.26,21871.69,20
+"2025-11",Q4,South,Technology,Home Office,0.5035000000000001,0.25175000000000003,Same Day,2,51005.990000000005,46923.85,4082.14,6
+"2025-11",Q4,South,Technology,Home Office,0.3235,0.3235,Second Class,1,21432.71,21702.03,-269.32,4
+"2025-11",Q4,South,Technology,Home Office,0.8003,0.26676666666666665,Standard Class,3,26624.73,24911.83,1712.9099999999999,5
+"2025-11",Q4,West,Furniture,Consumer,0.2593,0.12965,First Class,2,11437.68,9173.33,2264.35,3
+"2025-11",Q4,West,Furniture,Consumer,0.1088,0.1088,Same Day,1,6782.71,5374.6,1408.11,1
+"2025-11",Q4,West,Furniture,Consumer,0.3085,0.15425,Standard Class,2,45025.979999999996,37688.729999999996,7337.25,8
+"2025-11",Q4,West,Furniture,Corporate,0.1995,0.1995,Same Day,1,26129.44,23050.9,3078.54,4
+"2025-11",Q4,West,Furniture,Corporate,0.3523,0.11743333333333333,Standard Class,3,76931.26,61385.200000000004,15546.060000000001,9
+"2025-11",Q4,West,Furniture,Home Office,0.1198,0.1198,First Class,1,12720.66,10205.94,2514.72,3
+"2025-11",Q4,West,Office Supplies,Consumer,0.2102,0.2102,Same Day,1,15588.37,12838.19,2750.18,3
+"2025-11",Q4,West,Office Supplies,Consumer,0.1571,0.1571,Second Class,1,4207.46,3246.95,960.51,2
+"2025-11",Q4,West,Office Supplies,Consumer,0.8799,0.14665,Standard Class,6,61307.880000000005,45494.05,15813.83,17
+"2025-11",Q4,West,Office Supplies,Corporate,0.1332,0.1332,First Class,1,8551.87,6417.3,2134.57,3
+"2025-11",Q4,West,Office Supplies,Corporate,0.2681,0.13405,Standard Class,2,47721.07,35963.49,11757.59,15
+"2025-11",Q4,West,Office Supplies,Home Office,0.47040000000000004,0.15680000000000002,Standard Class,3,39709.479999999996,30942.14,8767.34,11
+"2025-11",Q4,West,Technology,Consumer,0.2737,0.13685,First Class,2,21997.2,17286.3,4710.91,4
+"2025-11",Q4,West,Technology,Consumer,0.19,0.06333333333333334,Same Day,3,86056.9,61451.75,24605.14,10
+"2025-11",Q4,West,Technology,Consumer,0.3262,0.10873333333333333,Second Class,3,110086.59,83471.43,26615.17,13
+"2025-11",Q4,West,Technology,Consumer,0.838,0.10475,Standard Class,8,213519.7,160714.31,52805.37,23
+"2025-11",Q4,West,Technology,Corporate,0.1209,0.1209,First Class,1,69012.71,53249.23,15763.48,6
+"2025-11",Q4,West,Technology,Corporate,0.0994,0.0994,Same Day,1,81958.23,61728.17,20230.06,5
+"2025-11",Q4,West,Technology,Corporate,1.0105,0.14435714285714285,Standard Class,7,201127.53,158511.44,42616.090000000004,22
+"2025-12",Q4,East,Furniture,Consumer,0.1202,0.1202,First Class,1,42322.99,33633.69,8689.3,4
+"2025-12",Q4,East,Furniture,Consumer,0.15,0.15,Same Day,1,10108.63,8314.85,1793.79,3
+"2025-12",Q4,East,Furniture,Consumer,0.9967,0.16611666666666666,Standard Class,6,135857.1,115941.61,19915.46,20
+"2025-12",Q4,East,Furniture,Corporate,0.0041,0.0041,Same Day,1,25048.67,17585.61,7463.06,4
+"2025-12",Q4,East,Furniture,Corporate,0.0201,0.0201,Second Class,1,17461.63,12459.22,5002.41,2
+"2025-12",Q4,East,Furniture,Corporate,0.3063,0.15315,Standard Class,2,102616.51000000001,82519.51,20097.0,8
+"2025-12",Q4,East,Furniture,Home Office,0.1304,0.1304,First Class,1,47135.45,37898.55,9236.9,4
+"2025-12",Q4,East,Furniture,Home Office,0.0588,0.0588,Same Day,1,26893.31,19979.05,6914.25,2
+"2025-12",Q4,East,Furniture,Home Office,0.2231,0.2231,Second Class,1,19137.79,17223.68,1914.1,2
+"2025-12",Q4,East,Furniture,Home Office,0.1863,0.1863,Standard Class,1,68967.74,59260.35,9707.39,4
+"2025-12",Q4,East,Office Supplies,Consumer,0.1512,0.0756,First Class,2,18387.670000000002,12808.64,5579.030000000001,5
+"2025-12",Q4,East,Office Supplies,Consumer,0.1295,0.1295,Second Class,1,6871.7,5083.45,1788.25,2
+"2025-12",Q4,East,Office Supplies,Consumer,0.4155,0.13849999999999998,Standard Class,3,26566.63,19930.28,6636.35,10
+"2025-12",Q4,East,Office Supplies,Corporate,0.0805,0.0805,Standard Class,1,38363.19,26867.99,11495.2,9
+"2025-12",Q4,East,Office Supplies,Home Office,0.1119,0.1119,Same Day,1,8268.43,5995.81,2272.62,3
+"2025-12",Q4,East,Office Supplies,Home Office,0.4602,0.1534,Second Class,3,47024.33,34971.22,12053.11,11
+"2025-12",Q4,East,Office Supplies,Home Office,0.2056,0.2056,Standard Class,1,6695.78,5428.41,1267.37,4
+"2025-12",Q4,East,Technology,Consumer,0.4189,0.13963333333333333,First Class,3,79475.98,62148.06,17327.93,10
+"2025-12",Q4,East,Technology,Consumer,0.0588,0.0588,Same Day,1,56438.63,40273.12,16165.52,5
+"2025-12",Q4,East,Technology,Consumer,0.1655,0.1655,Second Class,1,19512.97,15704.08,3808.89,2
+"2025-12",Q4,East,Technology,Consumer,0.3513,0.087825,Standard Class,4,133900.57,98965.67,34934.89,13
+"2025-12",Q4,East,Technology,Corporate,0.0932,0.0932,First Class,1,45838.22,33950.0,11888.21,3
+"2025-12",Q4,East,Technology,Corporate,0.1116,0.1116,Same Day,1,17609.52,13312.37,4297.15,2
+"2025-12",Q4,East,Technology,Corporate,0.1499,0.07495,Second Class,2,87831.18,64113.65,23717.55,7
+"2025-12",Q4,East,Technology,Corporate,0.5403,0.10806,Standard Class,5,283648.82,214451.87,69196.97,24
+"2025-12",Q4,East,Technology,Home Office,0.3201,0.16005,Same Day,2,113472.09,90540.59,22931.5,10
+"2025-12",Q4,East,Technology,Home Office,0.2625,0.08750000000000001,Standard Class,3,118860.9,84072.39,34788.51,9
+"2025-12",Q4,North,Furniture,Consumer,0.23099999999999998,0.11549999999999999,Same Day,2,18487.09,14976.970000000001,3510.12,5
+"2025-12",Q4,North,Furniture,Consumer,0.073,0.073,Second Class,1,51209.81,38626.2,12583.62,4
+"2025-12",Q4,North,Furniture,Consumer,0.2339,0.11695,Standard Class,2,30279.98,23973.01,6306.97,5
+"2025-12",Q4,North,Furniture,Corporate,0.1194,0.1194,First Class,1,17747.56,14092.01,3655.55,3
+"2025-12",Q4,North,Furniture,Corporate,0.1621,0.08105,Standard Class,2,24010.94,18210.88,5800.0599999999995,7
+"2025-12",Q4,North,Office Supplies,Consumer,0.18009999999999998,0.09004999999999999,Same Day,2,15378.18,11023.15,4355.04,4
+"2025-12",Q4,North,Office Supplies,Consumer,0.2387,0.11935,Second Class,2,29510.96,21590.54,7920.42,8
+"2025-12",Q4,North,Office Supplies,Consumer,0.2485,0.08283333333333333,Standard Class,3,46563.72,32998.7,13565.02,11
+"2025-12",Q4,North,Technology,Consumer,0.0598,0.0598,Second Class,1,29932.95,21380.56,8552.39,3
+"2025-12",Q4,North,Technology,Consumer,0.34700000000000003,0.11566666666666668,Standard Class,3,73321.92,58414.409999999996,14907.5,8
+"2025-12",Q4,North,Technology,Corporate,0.2057,0.10285,First Class,2,129107.65000000001,98704.20999999999,30403.449999999997,8
+"2025-12",Q4,North,Technology,Corporate,0.1804,0.1804,Same Day,1,110195.33,90291.46,19903.87,8
+"2025-12",Q4,North,Technology,Corporate,0.0865,0.0865,Second Class,1,91501.65,67270.84,24230.81,5
+"2025-12",Q4,North,Technology,Home Office,0.188,0.094,Standard Class,2,102459.22,75059.41,27399.800000000003,11
+"2025-12",Q4,South,Furniture,Consumer,0.2177,0.2177,First Class,1,8608.13,7847.86,760.26,2
+"2025-12",Q4,South,Furniture,Consumer,0.2564,0.2564,Second Class,1,15891.23,15240.63,650.61,3
+"2025-12",Q4,South,Furniture,Consumer,2.5086,0.25085999999999997,Standard Class,10,99485.78,94567.47,4918.3,23
+"2025-12",Q4,South,Furniture,Corporate,0.43179999999999996,0.21589999999999998,First Class,2,63928.28,59437.28,4490.99,12
+"2025-12",Q4,South,Furniture,Corporate,0.2209,0.2209,Second Class,1,15111.06,13832.84,1278.22,2
+"2025-12",Q4,South,Furniture,Corporate,0.9395,0.1879,Standard Class,5,273961.36,240656.24,33305.13,25
+"2025-12",Q4,South,Furniture,Home Office,0.2081,0.2081,First Class,1,21597.23,19450.21,2147.01,2
+"2025-12",Q4,South,Furniture,Home Office,0.48410000000000003,0.24205000000000002,Standard Class,2,48052.75,45015.009999999995,3037.7400000000002,5
+"2025-12",Q4,South,Office Supplies,Consumer,0.7147,0.23823333333333332,First Class,3,39276.36,35653.45,3622.9,6
+"2025-12",Q4,South,Office Supplies,Consumer,0.237,0.237,Same Day,1,4276.64,3681.69,594.95,3
+"2025-12",Q4,South,Office Supplies,Consumer,1.7777,0.29628333333333334,Standard Class,6,78011.21,73071.07,4940.15,21
+"2025-12",Q4,South,Office Supplies,Corporate,0.1592,0.1592,Same Day,1,25191.01,19681.76,5509.25,4
+"2025-12",Q4,South,Office Supplies,Corporate,0.2652,0.2652,Second Class,1,5723.21,5116.05,607.16,3
+"2025-12",Q4,South,Office Supplies,Corporate,1.3185,0.2637,Standard Class,5,45449.51,41162.38,4287.1,14
+"2025-12",Q4,South,Office Supplies,Home Office,0.2641,0.2641,First Class,1,9571.37,8543.44,1027.93,3
+"2025-12",Q4,South,Office Supplies,Home Office,0.5924,0.2962,Standard Class,2,5981.78,5586.82,394.96,5
+"2025-12",Q4,South,Technology,Consumer,0.7108,0.23693333333333333,First Class,3,89787.49,78920.93000000001,10866.56,11
+"2025-12",Q4,South,Technology,Consumer,0.4354,0.2177,Same Day,2,75395.75,65405.909999999996,9989.84,7
+"2025-12",Q4,South,Technology,Consumer,1.1675,0.23349999999999999,Second Class,5,84345.33,74353.15,9992.19,12
+"2025-12",Q4,South,Technology,Consumer,0.7514,0.25046666666666667,Standard Class,3,66660.55,59896.49,6764.070000000001,8
+"2025-12",Q4,South,Technology,Corporate,0.1625,0.1625,Same Day,1,55793.49,45636.3,10157.19,7
+"2025-12",Q4,South,Technology,Corporate,0.2806,0.2806,Second Class,1,36327.75,34592.02,1735.73,5
+"2025-12",Q4,South,Technology,Corporate,1.4302,0.23836666666666664,Standard Class,6,344228.08,309141.17,35086.91,30
+"2025-12",Q4,South,Technology,Home Office,0.47909999999999997,0.23954999999999999,First Class,2,57188.740000000005,51751.270000000004,5437.47,7
+"2025-12",Q4,South,Technology,Home Office,1.0652000000000001,0.21304000000000003,Standard Class,5,147267.49,127278.81,19988.68,19
+"2025-12",Q4,West,Furniture,Consumer,0.4241,0.14136666666666667,Same Day,3,106586.32,85311.37999999999,21274.93,7
+"2025-12",Q4,West,Furniture,Consumer,0.1087,0.1087,Second Class,1,13875.08,10993.55,2881.53,2
+"2025-12",Q4,West,Furniture,Consumer,0.8225,0.13708333333333333,Standard Class,6,176468.94,143004.77,33464.16,17
+"2025-12",Q4,West,Furniture,Corporate,0.1961,0.1961,Same Day,1,22056.19,19375.04,2681.15,4
+"2025-12",Q4,West,Furniture,Corporate,0.5063,0.126575,Standard Class,4,116498.1,93494.11,23003.98,16
+"2025-12",Q4,West,Furniture,Home Office,0.3931,0.13103333333333333,Standard Class,3,101186.94,83038.4,18148.54,13
+"2025-12",Q4,West,Office Supplies,Consumer,0.3033,0.15165,First Class,2,29847.03,22879.88,6967.14,9
+"2025-12",Q4,West,Office Supplies,Consumer,0.1173,0.1173,Same Day,1,9237.01,6806.31,2430.7,6
+"2025-12",Q4,West,Office Supplies,Consumer,0.2999,0.14995,Second Class,2,29260.19,22286.309999999998,6973.88,8
+"2025-12",Q4,West,Office Supplies,Consumer,0.7299,0.14598,Standard Class,5,73122.48,56166.38,16956.09,15
+"2025-12",Q4,West,Office Supplies,Corporate,0.1566,0.1566,Second Class,1,18650.01,14383.73,4266.28,4
+"2025-12",Q4,West,Office Supplies,Corporate,0.3597,0.17985,Standard Class,2,51814.73,41072.19,10742.529999999999,14
+"2025-12",Q4,West,Office Supplies,Home Office,0.114,0.114,Second Class,1,12635.46,9276.37,3359.09,3
+"2025-12",Q4,West,Office Supplies,Home Office,0.6866,0.17165,Standard Class,4,31427.44,24670.260000000002,6757.18,9
+"2025-12",Q4,West,Technology,Consumer,0.1104,0.1104,First Class,1,19796.65,15095.45,4701.2,2
+"2025-12",Q4,West,Technology,Consumer,0.0342,0.0342,Second Class,1,14588.08,10245.98,4342.09,2
+"2025-12",Q4,West,Technology,Consumer,0.2136,0.1068,Standard Class,2,18960.03,14515.18,4444.85,2
+"2025-12",Q4,West,Technology,Corporate,0.5466,0.10932,Standard Class,5,153536.65,116427.54,37109.11,15
+"2025-12",Q4,West,Technology,Home Office,0.1561,0.1561,First Class,1,22252.95,17886.63,4366.31,3
+"2025-12",Q4,West,Technology,Home Office,0.0487,0.0487,Same Day,1,49018.07,34951.71,14066.36,5
+"2025-12",Q4,West,Technology,Home Office,0.244,0.122,Standard Class,2,63848.119999999995,49243.39,14604.73,7
